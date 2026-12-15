@@ -9,7 +9,7 @@ A network is trained from one dot per cell. It predicts a foreground mask, an of
 | Place | Content |
 |---|---|
 | This GitHub repository | code, per-frame result tables behind the numbers of the paper, dot annotations, count tables, expert-review labels |
-| Zenodo (`DOI to be added`) | microscopy images (TIFF), region masks, network weights, a copy of everything above |
+| Zenodo (`DOI to be added`) | microscopy images (TIFF), region masks, network weights (EMA weights only, see Set-up), a copy of everything above |
 | [XGB_UNetFuse](https://github.com/envai76/XGB_UNetFuse/tree/main/Dataset/Whole_Dataset) | external RBPMS data set (923 frames, 893 with dots), not copied here |
 
 ## Data
@@ -33,7 +33,7 @@ The reference dots were **not** changed by the review; the labels are reported n
 
 1. Create the environment: `pip install -r requirements.txt` (Python 3.10, one NVIDIA GPU for training and decoding).
 2. Download from Zenodo and unpack into this folder, so that the layout is `RGC_Structured_2/images/*.tif`, `RGC_Structured/images/*.tif`, `RGC_Structured/Regions/*.png`.
-3. Weights: put the files of `weights.zip` where the code expects them (`1_training/artifacts/training/08_geometry_consistent_finetune/latest.pth` is the main network).
+3. Weights: `weights_inference.zip` holds the EMA weights of the main network (52 + 40 epochs) and of its stage-1 starting point (`main_network_52_plus_40_epochs_ema.pth`, `stage1_epoch_052_ema.pth`). The optimizer state was removed to make the files 4 times smaller (about 100 MB each). Copy a file to the path the code expects, e.g. the main network to `1_training/artifacts/training/08_geometry_consistent_finetune/latest.pth`, and the stage-1 file to `1_training/artifacts/training/offset_scale_v2/checkpoint_epoch_052.pth`. These files are enough for inference, decoding, evaluation and for training the variants of `4_ablation_and_external` from stage 1; they cannot resume the original training runs.
 4. External data: clone XGB_UNetFuse next to this folder (`XGB_UNetFuse/Dataset/...`) or set the environment variable `RGC_EXTERNAL_ROOT`.
 
 All scripts find the repository root by looking for the folder `RGC_Structured_2`; run them from their own folder.

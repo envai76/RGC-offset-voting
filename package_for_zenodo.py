@@ -7,7 +7,7 @@ Example (PowerShell, one line):
 Creates, in --out:
     RGC-Structured-2.zip   images (TIFF), dots (PNG), count tables, expert-review labels of the 264 test frames
     RGC-Structured.zip     images (TIFF), dots (PNG), region masks, count tables of the training data
-    weights.zip            main network (52 + 40 epochs) and its stage-1 starting point
+    weights_inference.zip  EMA weights of the main network (52 + 40 epochs) and of its stage-1 starting point (optimizer state removed; needs torch)
     SHA256SUMS.txt         checksums of the three files
 Dots, count tables and review files are taken from this repository folder (--release, default: the folder of this script).
 Nothing is uploaded; upload the files yourself on zenodo.org. Existing files in --out are overwritten.
@@ -49,12 +49,17 @@ pack('RGC-Structured-2.zip', [(a.images_structured_2, '*.tif', 'images'), (R / '
                               (R / 'RGC_Structured_2', '*.csv', '.'), (R / 'RGC_Structured_2' / 'expert_review', '*', 'expert_review')])
 pack('RGC-Structured.zip', [(a.images_structured, '*.tif', 'images'), (a.regions_structured, '*.png', 'Regions'),
                             (R / 'RGC_Structured' / 'dots', '*.png', 'dots'), (R / 'RGC_Structured', '*.csv', '.')])
-with zipfile.ZipFile(OUT / 'weights.zip', 'w', zipfile.ZIP_STORED) as z:
-    z.write(a.weights_main, 'weights/main_network_52_plus_40_epochs.pth')
-    z.write(a.weights_stage1, 'weights/stage1_epoch_052.pth')
-print('weights.zip 2 files')
+import tempfile
+import torch
+with tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(OUT / 'weights_inference.zip', 'w', zipfile.ZIP_DEFLATED) as z:
+    for src, name in ((a.weights_main, 'main_network_52_plus_40_epochs_ema.pth'), (a.weights_stage1, 'stage1_epoch_052_ema.pth')):
+        c = torch.load(src, map_location='cpu', weights_only=False)
+        torch.save({'ema_state_dict': c['ema_state_dict'], 'epoch': c.get('epoch'), 'config': c.get('config'),
+                    'note': 'EMA weights only (inference and start of fine-tuning); optimizer state removed'}, Path(tmp) / name)
+        z.write(Path(tmp) / name, 'weights/' + name)
+print('weights_inference.zip 2 files')
 with open(OUT / 'SHA256SUMS.txt', 'w') as fh:
-    for name in ('RGC-Structured-2.zip', 'RGC-Structured.zip', 'weights.zip'):
+    for name in ('RGC-Structured-2.zip', 'RGC-Structured.zip', 'weights_inference.zip'):
         h = hashlib.sha256()
         with open(OUT / name, 'rb') as f:
             for chunk in iter(lambda: f.read(1 << 24), b''):
