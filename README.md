@@ -9,14 +9,14 @@ A network is trained from one dot per cell. It predicts a foreground mask, an of
 | Place | Content |
 |---|---|
 | This GitHub repository | code, per-frame result tables behind the numbers of the paper, dot annotations, count tables, expert-review labels |
-| Zenodo (`DOI to be added`) | microscopy images (TIFF), region masks, network weights (EMA weights only, see Set-up), a copy of everything above |
+| Zenodo ([10.5281/zenodo.25248113](https://doi.org/10.5281/zenodo.25248113)) | microscopy images (TIFF), region masks, network weights (EMA weights only, see Set-up), a copy of everything above |
 | [XGB_UNetFuse](https://github.com/envai76/XGB_UNetFuse/tree/main/Dataset/Whole_Dataset) | external RBPMS data set (923 frames, 893 with dots), not copied here |
 
 ## Data
 
 | Data set | Frames | Animals | Cells | Use in the paper |
 |---|---:|---:|---:|---|
-| RGC-Structured (`RGC_Structured/`) | 791 | 33 | 254,062 | training and tuning (split in `1_training/artifacts/structured1_animal_split_manifest.csv`) |
+| RGC-Structured (`RGC_Structured/`) | 791 | 33 | 253,612 | training and tuning (split in `1_training/artifacts/structured1_animal_split_manifest.csv`) |
 | RGC-Structured-2 (`RGC_Structured_2/`) | 264 | 11 | 84,237 | test set, never used for training or tuning |
 | External RBPMS (XGB_UNetFuse) | 923 (893 with dots) | 41 with dots | 303,851 | independent test; split 737 / 156 / 30 of that repository |
 

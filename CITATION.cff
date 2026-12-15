@@ -31,6 +31,5 @@ authors:
     orcid: "https://orcid.org/0000-0002-8742-5786"
     affiliation: "Faculty of Computer Science, Dalhousie University, Halifax, NS, Canada"
 license: MIT
-# TODO (author): fill after the Zenodo record exists
-# doi: 10.5281/zenodo.XXXXXXX
-# repository-code: "https://github.com/<owner>/<repo>"
+doi: 10.5281/zenodo.25248113
+repository-code: "https://github.com/envai76/RGC-offset-voting"
