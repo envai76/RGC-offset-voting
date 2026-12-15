@@ -1,0 +1,22 @@
+{
+ "pretrained": "cpsam",
+ "settings": {
+  "cellpose_sam_zs_F2": [
+   0.8,
+   0.0
+  ],
+  "cellpose_sam_zs_F1": [
+   0.8,
+   1.0
+  ]
+ },
+ "tuning_images": 96,
+ "tuning_animals": [
+  "15",
+  "20",
+  "23",
+  "47"
+ ],
+ "tuning_F2": 96.47153945666234,
+ "tuning_F1": 96.07496061969178
+}

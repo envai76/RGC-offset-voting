@@ -1,0 +1,19 @@
+# Versions used for the paper (Python 3.10, Windows 11, one NVIDIA GPU). Newer versions will probably work but were not tested.
+torch==2.5.1
+torchvision==0.20.1
+monai==1.5.1
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+scikit-image==0.25.2
+scikit-learn==1.7.2
+opencv-python-headless==4.10.0.84
+pillow==11.1.0
+tifffile==2025.5.10
+matplotlib==3.10.7
+tqdm==4.67.1
+openpyxl==3.1.5
+einops==0.8.1
+cellpose==4.2.1      # only for the Cellpose-SAM comparison
+nbformat==5.10.4
+ipykernel==7.0.1

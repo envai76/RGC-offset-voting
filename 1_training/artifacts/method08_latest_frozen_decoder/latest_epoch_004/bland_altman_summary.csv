@@ -1,0 +1,9 @@
+dataset,region,n,bias_percent,sd_percent,loa_low_percent,loa_high_percent,MAE_cells,MAPE_percent
+structured1_separate_report,Overall,72,-1.0046,5.8253,-12.4222,10.4129,14.5417,4.3696
+structured1_separate_report,C,24,-4.01,5.1733,-14.1496,6.1297,21.875,4.9815
+structured1_separate_report,M,24,-2.6541,3.6826,-9.872,4.5637,14.0,3.4448
+structured1_separate_report,P,24,3.6503,5.4364,-7.005,14.3055,7.75,4.6827
+structured2_external_test,Overall,264,4.4869,12.5165,-20.0455,29.0193,19.5871,6.8518
+structured2_external_test,C,88,2.7893,10.8379,-18.453,24.0315,25.8864,6.6544
+structured2_external_test,M,88,3.7269,10.197,-16.2592,23.7131,18.9545,6.2547
+structured2_external_test,P,88,6.9445,15.5739,-23.5802,37.4693,13.9205,7.6462

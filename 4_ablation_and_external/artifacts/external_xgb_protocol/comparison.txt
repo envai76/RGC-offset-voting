@@ -1,0 +1,70 @@
+Protocol of the XGB-UNetFuse paper. Ours: frozen network, NOT trained on these data. Published rows: trained on the train frames of this data set.
+ASE sign as in the paper (positive = under-estimation, Cgt - Cpred).
+
+=== TABLE 6 (count error, % of manual count; mean over images) ===
+method                                     set      n | AAE C / M / P | ASE C / M / P | Total AAE [95% animal-level interval]
+XGB-UNetFuse (published, trained)          train      |   6.42 /   7.40 /   8.17 |  +3.29 /  +1.84 /  -4.37 | 7.35
+old                                        train  737 |   8.82 /   8.39 /   5.97 |  +8.30 /  +7.12 /  +3.04 | 7.70 [6.42, 9.25]
+tier1                                      train  737 |   5.71 /   6.37 /   6.18 |  -2.67 /  -2.93 /  -4.82 | 6.10 [4.95, 7.38]
+centre                                     train  737 |   8.53 /   9.40 /  11.33 |  -7.03 /  -7.63 / -10.90 | 9.78 [8.14, 11.50]
+cp_finetuned                               train  737 |   6.22 /   5.60 /   4.14 |  -0.04 /  -0.57 /  -0.21 | 5.30 [4.65, 6.05]
+
+XGB-UNetFuse (published, trained)          test       |  10.32 /   6.28 /   6.75 |  +1.99 /  +2.15 /  -4.14 | 7.71
+old                                        test   156 |  12.14 /   7.76 /   5.39 |  +8.10 /  +6.59 /  +3.03 | 8.33 [6.57, 10.21]
+tier1                                      test   156 |   9.49 /   4.93 /   5.61 |  -3.60 /  -2.57 /  -4.22 | 6.60 [4.86, 9.06]
+centre                                     test   156 |  12.10 /   8.22 /   8.76 |  -7.86 /  -6.95 /  -8.33 | 9.62 [7.31, 12.68]
+cp_finetuned                               test   156 |   7.30 /   6.29 /   3.45 |  -0.23 /  -1.07 /  -0.20 | 5.64 [4.69, 6.65]
+
+XGB-UNetFuse (published, trained)          eval       |   7.66 /   3.15 /   5.47 |  +7.66 /  +3.15 /  +5.47 | 5.64
+old                                        eval    30 |   6.44 /   2.19 /   5.67 |  -1.50 /  +1.48 /  +5.03 | 4.84 [3.47, 7.59]
+tier1                                      eval    30 |  10.93 /   4.73 /   4.64 |  -9.43 /  -4.73 /  +0.89 | 7.40 [3.03, 11.92]
+centre                                     eval    30 |  11.97 /   7.02 /   6.41 | -10.92 /  -7.02 /  -2.18 | 9.02 [4.29, 13.01]
+cp_finetuned                               eval    30 |   9.37 /   4.29 /   5.24 |  -7.16 /  -2.37 /  +2.33 | 6.72 [3.39, 11.09]
+
+=== TABLE 7 (centroid detection, tolerance 40 px, one-to-one; per-image means; optimal assignment, greedy and pooled in the csv) ===
+method                                     set   scope            J       P       R      F1   (greedy J / pooled J)
+XGB-UNetFuse (published, trained)          train Central     0.7691  0.8865  0.8529  0.8676
+XGB-UNetFuse (published, trained)          train Middle      0.7682  0.8816  0.8564  0.8665
+XGB-UNetFuse (published, trained)          train Peripheral  0.7534  0.8461  0.8712  0.8558
+XGB-UNetFuse (published, trained)          train Overall     0.7634  0.8711  0.8603  0.8632
+U-Net (published, trained)                 train Overall     0.7659  0.8615  0.8751  0.8642
+Light-U-Net (published, trained)           train Overall     0.7248  0.8846  0.8035  0.8378
+old                                        train Central     0.7937  0.9241  0.8489  0.8829   (0.7807 / 0.7930)
+old                                        train Middle      0.8015  0.9233  0.8582  0.8871   (0.7901 / 0.8021)
+old                                        train Peripheral  0.8055  0.9063  0.8772  0.8900   (0.7996 / 0.8079)
+old                                        train Overall     0.8004  0.9178  0.8617  0.8867   (0.7904 / 0.8000)   J [0.7858, 0.8139]
+tier1                                      train Central     0.8237  0.8912  0.9154  0.9021   (0.8080 / 0.8234)
+tier1                                      train Middle      0.8247  0.8918  0.9152  0.9017   (0.8118 / 0.8275)
+tier1                                      train Peripheral  0.8152  0.8792  0.9160  0.8956   (0.8082 / 0.8200)
+tier1                                      train Overall     0.8212  0.8873  0.9156  0.8998   (0.8094 / 0.8241)   J [0.8084, 0.8333]
+centre                                     train Central     0.8085  0.8651  0.9244  0.8925   (0.7916 / 0.8072)
+centre                                     train Middle      0.8083  0.8641  0.9243  0.8911   (0.7944 / 0.8102)
+centre                                     train Peripheral  0.7896  0.8417  0.9250  0.8793   (0.7820 / 0.7934)
+centre                                     train Overall     0.8020  0.8568  0.9246  0.8876   (0.7893 / 0.8050)   J [0.7873, 0.8164]
+cp_finetuned                               train Central     0.8046  0.8915  0.8920  0.8901   (0.7890 / 0.8046)
+cp_finetuned                               train Middle      0.8137  0.8938  0.8996  0.8954   (0.8005 / 0.8159)
+cp_finetuned                               train Peripheral  0.8100  0.8929  0.8957  0.8935   (0.8034 / 0.8135)
+cp_finetuned                               train Overall     0.8096  0.8928  0.8959  0.8931   (0.7979 / 0.8110)   J [0.7981, 0.8211]
+
+XGB-UNetFuse (published, trained)          test  Central     0.7416  0.8701  0.8377  0.8493
+XGB-UNetFuse (published, trained)          test  Middle      0.7776  0.8864  0.8636  0.8737
+XGB-UNetFuse (published, trained)          test  Peripheral  0.7676  0.8542  0.8820  0.8664
+XGB-UNetFuse (published, trained)          test  Overall     0.7629  0.8704  0.8617  0.8636
+U-Net (published, trained)                 test  Overall     0.7642  0.8592  0.8765  0.8639
+Light-U-Net (published, trained)           test  Overall     0.7261  0.8839  0.8069  0.8390
+old                                        test  Central     0.7609  0.9074  0.8285  0.8606   (0.7473 / 0.7664)
+old                                        test  Middle      0.8080  0.9246  0.8640  0.8913   (0.7961 / 0.8055)
+old                                        test  Peripheral  0.8143  0.9113  0.8816  0.8952   (0.8075 / 0.8214)
+old                                        test  Overall     0.7953  0.9147  0.8588  0.8830   (0.7846 / 0.7943)   J [0.7785, 0.8113]
+tier1                                      test  Central     0.7922  0.8732  0.8973  0.8816   (0.7750 / 0.7997)
+tier1                                      test  Middle      0.8356  0.8989  0.9207  0.9088   (0.8209 / 0.8332)
+tier1                                      test  Peripheral  0.8244  0.8879  0.9176  0.9008   (0.8171 / 0.8326)
+tier1                                      test  Overall     0.8181  0.8871  0.9123  0.8975   (0.8052 / 0.8201)   J [0.8022, 0.8342]
+centre                                     test  Central     0.7768  0.8488  0.9037  0.8713   (0.7589 / 0.7850)
+centre                                     test  Middle      0.8213  0.8734  0.9301  0.8995   (0.8053 / 0.8169)
+centre                                     test  Peripheral  0.8028  0.8577  0.9231  0.8877   (0.7951 / 0.8116)
+centre                                     test  Overall     0.8010  0.8603  0.9194  0.8867   (0.7873 / 0.8034)   J [0.7828, 0.8188]
+cp_finetuned                               test  Central     0.7785  0.8754  0.8763  0.8735   (0.7626 / 0.7841)
+cp_finetuned                               test  Middle      0.8179  0.8956  0.9036  0.8973   (0.8035 / 0.8163)
+cp_finetuned                               test  Peripheral  0.8200  0.8988  0.9007  0.8993   (0.8126 / 0.8254)
+cp_finetuned                               test  Overall     0.8062  0.8903  0.8940  0.8905   (0.7937 / 0.8060)   J [0.7923, 0.8206]

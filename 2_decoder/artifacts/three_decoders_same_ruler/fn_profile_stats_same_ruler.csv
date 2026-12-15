@@ -1,0 +1,10 @@
+decoder,region,n,FN_total,mean_FN_rate_percent,sd_FN_rate_percent,worst_image_FN_rate_percent
+old,C,88,1527,4.043,2.805,14.809
+old,M,88,948,3.088,2.022,12.322
+old,P,88,535,2.548,1.866,7.547
+tier1,C,88,582,1.536,1.78,9.137
+tier1,M,88,315,1.085,1.434,10.427
+tier1,P,88,231,1.148,1.335,6.604
+tier1_refined,C,88,559,1.477,1.74,9.137
+tier1_refined,M,88,309,1.071,1.424,10.427
+tier1_refined,P,88,228,1.137,1.331,6.604

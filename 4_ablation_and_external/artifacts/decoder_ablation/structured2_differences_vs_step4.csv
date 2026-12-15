@@ -1,0 +1,16 @@
+method,reference,metric,difference,lo,hi,significant
+"1 single pass, global threshold, one radius",4 + radius from predicted spacing (TIER1 structure),recall,-1.049420088559657,-1.2495275008013773,-0.8631949674224266,True
+"1 single pass, global threshold, one radius",4 + radius from predicted spacing (TIER1 structure),precision,0.645306586059732,0.5655455448654234,0.7237394587278125,True
+"1 single pass, global threshold, one radius",4 + radius from predicted spacing (TIER1 structure),F1,-0.1794291204606111,-0.3188689205904161,-0.058511551283321965,True
+"1 single pass, global threshold, one radius",4 + radius from predicted spacing (TIER1 structure),F2,-0.6958106160333983,-0.8730307094418702,-0.5364019889874391,True
+"1 single pass, global threshold, one radius",4 + radius from predicted spacing (TIER1 structure),count_bias_pct,-1.791374336692902,-1.9682181527642904,-1.6154144640242343,True
+2 + flip averaging (4 passes),4 + radius from predicted spacing (TIER1 structure),recall,-0.7170245853959614,-0.8861116028069642,-0.5708203080557309,True
+2 + flip averaging (4 passes),4 + radius from predicted spacing (TIER1 structure),precision,0.6742389437855252,0.5766322775106797,0.7613107794068765,True
+2 + flip averaging (4 passes),4 + radius from predicted spacing (TIER1 structure),F1,-0.0017175405053819759,-0.12840132974737023,0.10756186263275276,False
+2 + flip averaging (4 passes),4 + radius from predicted spacing (TIER1 structure),F2,-0.42601402135130684,-0.5800174573819892,-0.29489570752001204,True
+2 + flip averaging (4 passes),4 + radius from predicted spacing (TIER1 structure),count_bias_pct,-1.475598608687394,-1.617544635569451,-1.3291813393906056,True
+3 + local threshold,4 + radius from predicted spacing (TIER1 structure),recall,-0.10565428493417528,-0.13133002937569743,-0.0812295502516662,True
+3 + local threshold,4 + radius from predicted spacing (TIER1 structure),precision,0.1384961089486012,0.11648677864389505,0.1619632829875058,True
+3 + local threshold,4 + radius from predicted spacing (TIER1 structure),F1,0.020600543380837166,0.00399306375907571,0.040438782014924575,True
+3 + local threshold,4 + radius from predicted spacing (TIER1 structure),F2,-0.0541074697570707,-0.07551333455787841,-0.03189442034609834,True
+3 + local threshold,4 + radius from predicted spacing (TIER1 structure),count_bias_pct,-0.2611678953429015,-0.2933612966492447,-0.22954616231988792,True

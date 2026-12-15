@@ -1,0 +1,4 @@
+decoder,TP_total,FN_missed,FP_interior,FP_border_ignored,precision,recall,F1
+old,81227,3010,2825,2630,0.9664,0.9643,0.9653
+tier1,83109,1128,4057,4804,0.9535,0.9866,0.9697
+tier1_refined,83141,1096,4137,4869,0.9526,0.987,0.9695

@@ -1,0 +1,5 @@
+method,matched,missed,additional,accepted,rejected,not_seen,recall_vs_corrected_GT,wrong_min,wrong_max
+TIER1 (original),29938,757,900,769,131,0,97.59,131,131
+REFINED TIER1,29959,736,929,768,131,30,97.66,131,161
+Cellpose-SAM fine-tuned,30299,396,1805,664,84,1057,98.41,84,1141
+Cellpose-SAM zero-shot F2-tuned,29847,848,1692,539,28,1125,96.57,28,1153

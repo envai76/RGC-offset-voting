@@ -1,0 +1,29 @@
+{
+ "tier1": {
+  "frames": 30,
+  "mean_s": 1.66,
+  "median_s": 1.66,
+  "min_s": 1.63,
+  "max_s": 1.69,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "note": "read 0.02 + network 4 passes 1.49 + TIER1 decoder 0.16"
+ },
+ "tier1_refined": {
+  "frames": 30,
+  "mean_s": 1.66,
+  "median_s": 1.66,
+  "min_s": 1.63,
+  "max_s": 1.69,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "note": "same four passes as TIER1, decoder 0.16 s"
+ },
+ "old": {
+  "frames": 10,
+  "mean_s": 0.49,
+  "median_s": 0.49,
+  "min_s": 0.49,
+  "max_s": 0.49,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "note": "1 network pass + OLD decoder (median of 10 runs; min/max not recorded, equal to the median here)"
+ }
+}

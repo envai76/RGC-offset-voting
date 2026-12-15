@@ -1,0 +1,31 @@
+method,radius_px,one_to_one,additional,accepted,rejected,pending
+OLD,5.0,False,2825,2351,381,93
+OLD,5.0,True,2825,2351,381,93
+OLD,10.0,False,2825,2365,390,70
+OLD,10.0,True,2825,2365,390,70
+OLD,15.0,False,2825,2376,391,58
+OLD,15.0,True,2825,2376,391,58
+TIER1,5.0,False,4057,3233,824,0
+TIER1,5.0,True,4057,3233,824,0
+TIER1,10.0,False,4057,3233,824,0
+TIER1,10.0,True,4057,3233,824,0
+TIER1,15.0,False,4057,3233,824,0
+TIER1,15.0,True,4057,3233,824,0
+Centre heat map,5.0,False,5506,2939,640,1927
+Centre heat map,5.0,True,5506,2939,640,1927
+Centre heat map,10.0,False,5506,3049,713,1744
+Centre heat map,10.0,True,5506,3048,713,1745
+Centre heat map,15.0,False,5506,3080,726,1700
+Centre heat map,15.0,True,5506,3076,726,1704
+Cellpose-SAM zero-shot (F2),5.0,False,5176,2035,164,2977
+Cellpose-SAM zero-shot (F2),5.0,True,5176,2035,164,2977
+Cellpose-SAM zero-shot (F2),10.0,False,5176,2346,223,2607
+Cellpose-SAM zero-shot (F2),10.0,True,5176,2346,223,2607
+Cellpose-SAM zero-shot (F2),15.0,False,5176,2415,245,2516
+Cellpose-SAM zero-shot (F2),15.0,True,5176,2412,244,2520
+Cellpose-SAM fine-tuned,5.0,False,6135,2612,389,3134
+Cellpose-SAM fine-tuned,5.0,True,6135,2612,387,3136
+Cellpose-SAM fine-tuned,10.0,False,6135,2822,485,2828
+Cellpose-SAM fine-tuned,10.0,True,6135,2820,477,2838
+Cellpose-SAM fine-tuned,15.0,False,6135,2861,521,2753
+Cellpose-SAM fine-tuned,15.0,True,6135,2845,498,2792

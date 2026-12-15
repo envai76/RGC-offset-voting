@@ -1,0 +1,2 @@
+method,TP,FN,FP_interior,FP_border,precision,recall,F1,F2,count_bias_pct,missed,extra_interior
+centre_heatmap,83233,1004,5506,5287,93.79528730321505,98.80812469579877,96.23647211173805,97.76314522172395,5.344444840153376,1004,5506

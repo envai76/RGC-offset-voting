@@ -1,0 +1,9 @@
+{
+  "threshold": 0.4,
+  "peak_distance": 9,
+  "tuning_F2": 97.72943022647577,
+  "tuning_F1": 96.39325466966035,
+  "tuning_missed": 417,
+  "tuning_extra_interior": 1848,
+  "edge_of_grid": []
+}

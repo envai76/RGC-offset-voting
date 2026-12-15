@@ -1,0 +1,3 @@
+frames finished by the expert: 264; interior TIER1 candidates in them: 4057; decided: 4057
+TIER1 additional detections now in these frames: 4057; decided candidates 4057; decided candidates that have a current TIER1 additional detection within 10 px: 4057; current TIER1 detections without a decided candidate: 0
+a small difference is expected only if the review list was made with a slightly different TIER1 run

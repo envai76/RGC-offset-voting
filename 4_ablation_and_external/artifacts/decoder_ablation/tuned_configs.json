@@ -1,0 +1,50 @@
+{
+  "1 single pass, global threshold, one radius": {
+    "mask_threshold": 0.35,
+    "std_factor": 3.0,
+    "peak_distance": 5,
+    "merge_factor": 0.3,
+    "threshold_window": 64,
+    "local_threshold": false,
+    "per_peak_radius": false,
+    "tta": false,
+    "use_mask": true,
+    "constant_spacing": null
+  },
+  "2 + flip averaging (4 passes)": {
+    "mask_threshold": 0.35,
+    "std_factor": 3.0,
+    "peak_distance": 5,
+    "merge_factor": 0.3,
+    "threshold_window": 64,
+    "local_threshold": false,
+    "per_peak_radius": false,
+    "tta": true,
+    "use_mask": true,
+    "constant_spacing": null
+  },
+  "3 + local threshold": {
+    "mask_threshold": 0.35,
+    "std_factor": 1.5,
+    "peak_distance": 7,
+    "merge_factor": 0.3,
+    "threshold_window": 64,
+    "local_threshold": true,
+    "per_peak_radius": false,
+    "tta": true,
+    "use_mask": true,
+    "constant_spacing": null
+  },
+  "4 + radius from predicted spacing (TIER1 structure)": {
+    "mask_threshold": 0.35,
+    "std_factor": 1.5,
+    "peak_distance": 7,
+    "merge_factor": 0.3,
+    "threshold_window": 64,
+    "local_threshold": true,
+    "per_peak_radius": true,
+    "tta": true,
+    "use_mask": true,
+    "constant_spacing": null
+  }
+}

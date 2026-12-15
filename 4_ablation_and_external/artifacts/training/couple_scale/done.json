@@ -1,0 +1,7 @@
+{
+  "variant": "couple_scale",
+  "epochs": 15,
+  "training_seconds_all_epochs": 5175.387095689774,
+  "training_hours_all_epochs": 1.4376075265804926,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER"
+}

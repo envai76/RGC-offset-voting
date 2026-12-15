@@ -1,0 +1,13 @@
+with the scale head = full, without = no_scale; RGC-Structured-2, 264 images
+pooled missed:  full 1196   no_scale 1312   (difference 116 cells)
+pooled extra interior: full 4285   no_scale 4080   (difference 205 detections)
+
+ground-truth dots found only with the scale head:    148
+ground-truth dots found only without the scale head: 32
+   net: 116  (should equal the missed-cell difference above)
+
+extra interior detections only with the scale head:    246
+extra interior detections only without the scale head: 41
+extra interior detections present in both:             4039  (not in the review list)
+   net: 205  (close to, but not exactly, the pooled difference, because of the 10 px grouping)
+items in review_extras_blind.csv: 287

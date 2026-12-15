@@ -1,0 +1,8 @@
+,OLD,TIER1,REFINED TIER1
+Passes per image,1,"4 (original + 3 flips, averaged)","4 (original + 3 flips, averaged)"
+Mask threshold,0.6,0.35,0.35
+Detection threshold,whole image: mean + 4 SD of the vote map,local 64 px window: local mean + 2 SD,local 64 px window: local mean + 1.5 SD
+Minimum peak distance (px),7,5,7
+Merge distance,one per image (0.35 x cell-size estimate),per candidate (0.3 x local cell-size estimate),per candidate (0.3 x local cell-size estimate)
+Tuned on (held-out RGC-Structured animals),"15, 20, 23, 47","15, 20, 23, 47","15, 20, 23, 47"
+Tuned for,accurate total cell count,"F2 score (a miss weighs 4x an extra), plain 25 px matching",F2 score using the scoring rules of this package (strict / rescue / border)

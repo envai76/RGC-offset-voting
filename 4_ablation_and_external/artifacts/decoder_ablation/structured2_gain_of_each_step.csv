@@ -1,0 +1,16 @@
+method,reference,metric,difference,lo,hi,significant,added_step
+2 + flip averaging (4 passes),"1 single pass, global threshold, one radius",recall,0.3323955031636956,0.2642596226064658,0.4135274288399202,True,2 + flip averaging (4 passes)
+2 + flip averaging (4 passes),"1 single pass, global threshold, one radius",precision,0.028932357725793167,-0.011028067672909,0.06791708313076937,False,2 + flip averaging (4 passes)
+2 + flip averaging (4 passes),"1 single pass, global threshold, one radius",F1,0.17771157995522913,0.1390640839935962,0.2183884542610947,True,2 + flip averaging (4 passes)
+2 + flip averaging (4 passes),"1 single pass, global threshold, one radius",F2,0.2697965946820915,0.2152574256694308,0.3332447217376042,True,2 + flip averaging (4 passes)
+2 + flip averaging (4 passes),"1 single pass, global threshold, one radius",count_bias_pct,0.315775728005508,0.22841534190822826,0.41723634667775944,True,2 + flip averaging (4 passes)
+3 + local threshold,2 + flip averaging (4 passes),recall,0.6113703004617861,0.48530555965624983,0.7622602745562648,True,3 + local threshold
+3 + local threshold,2 + flip averaging (4 passes),precision,-0.535742834836924,-0.6248570291169478,-0.4391980509592728,True,3 + local threshold
+3 + local threshold,2 + flip averaging (4 passes),F1,0.022318083886219142,-0.07452084991283137,0.1393752733135187,False,3 + local threshold
+3 + local threshold,2 + flip averaging (4 passes),F2,0.37190655159423613,0.25739190816709046,0.5086591374239222,True,3 + local threshold
+3 + local threshold,2 + flip averaging (4 passes),count_bias_pct,1.2144307133444925,1.0809879726392435,1.3433729193291306,True,3 + local threshold
+4 + radius from predicted spacing (TIER1 structure),3 + local threshold,recall,0.10565428493417528,0.08122955025166619,0.1313300293756974,True,4 + radius from predicted spacing (TIER1 structure)
+4 + radius from predicted spacing (TIER1 structure),3 + local threshold,precision,-0.1384961089486012,-0.16196328298750587,-0.11648677864389506,True,4 + radius from predicted spacing (TIER1 structure)
+4 + radius from predicted spacing (TIER1 structure),3 + local threshold,F1,-0.020600543380837166,-0.04043878201492461,-0.003993063759075712,True,4 + radius from predicted spacing (TIER1 structure)
+4 + radius from predicted spacing (TIER1 structure),3 + local threshold,F2,0.0541074697570707,0.03189442034609833,0.07551333455787841,True,4 + radius from predicted spacing (TIER1 structure)
+4 + radius from predicted spacing (TIER1 structure),3 + local threshold,count_bias_pct,0.2611678953429015,0.22954616231988792,0.2933612966492447,True,4 + radius from predicted spacing (TIER1 structure)

@@ -1,0 +1,46 @@
+Merge rules on RGC-Structured-2 (cells; animal-level 95% intervals in structured2_differences_vs_peak.csv)
+
+method    TP  FN  FP_interior  FP_border  precision  recall    F1    F2  count_bias_pct
+ fixed 83399 838         4816       4961      94.54   99.01 96.72 98.08            4.72
+ frame 83399 838         4816       4961      94.54   99.01 96.72 98.08            4.72
+  peak 83399 838         4815       4961      94.54   99.01 96.72 98.08            4.72
+
+Close pairs of annotated cells (both found separately / one found = the pair was merged or one cell lost / none):
+ pair_distance_px  rule  pairs  both_found  one_found  none_found  both_found_%
+               15 fixed      9           8          1           0         88.89
+               15 frame      9           8          1           0         88.89
+               15  peak      9           8          1           0         88.89
+               20 fixed     62          54          8           0         87.10
+               20 frame     62          54          8           0         87.10
+               20  peak     62          54          8           0         87.10
+               25 fixed    318         259         59           0         81.45
+               25 frame    318         259         59           0         81.45
+               25  peak    318         259         59           0         81.45
+               36 fixed   5174        4632        538           4         89.52
+               36 frame   5174        4632        538           4         89.52
+               36  peak   5174        4632        538           4         89.52
+
+Cost: extra detections by type (next to a cell = within 30 px of an annotated cell; near a close pair = within 30 px of a cell of a pair closer than 25 px):
+       missed  extra_interior  extra_next_to_a_cell  extra_isolated  extra_near_a_close_pair
+rule                                                                                        
+fixed     838            4816                  1748            3068                        5
+frame     838            4816                  1748            3068                        5
+peak      838            4815                  1747            3068                        5
+
+Difference to the peak rule (cells, animal-level 95% interval; only rows whose interval excludes zero):
+Empty DataFrame
+Columns: [rule, minus, quantity, difference_cells, lo, hi, excludes_zero]
+Index: []
+
+Pairs closer than 25 px by region:
+              pairs_25px  both_found_25px  one_found_25px  missed  extra_interior
+rule  region                                                                     
+fixed C              193              151              42     443            2669
+      M               88               79               9     233            1499
+      P               37               29               8     162             648
+frame C              193              151              42     443            2669
+      M               88               79               9     233            1499
+      P               37               29               8     162             648
+peak  C              193              151              42     443            2669
+      M               88               79               9     233            1499
+      P               37               29               8     162             647

@@ -1,0 +1,301 @@
+item_id,methods
+U00270,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00837,Cellpose-SAM fine-tuned
+U01356,Cellpose-SAM fine-tuned
+U00666,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01522,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00756,Cellpose-SAM fine-tuned
+U00219,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01537,Cellpose-SAM fine-tuned
+U01830,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01068,Cellpose-SAM fine-tuned
+U00277,Cellpose-SAM fine-tuned
+U01704,Cellpose-SAM fine-tuned
+U01837,Cellpose-SAM fine-tuned
+U00949,Cellpose-SAM fine-tuned
+U01518,Cellpose-SAM fine-tuned
+U00523,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01721,Cellpose-SAM fine-tuned
+U01131,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00061,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01178,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01717,Cellpose-SAM fine-tuned
+U01266,Cellpose-SAM fine-tuned
+U01558,Cellpose-SAM fine-tuned
+U00599,Cellpose-SAM fine-tuned
+U00190,Cellpose-SAM fine-tuned
+U00448,Cellpose-SAM fine-tuned
+U01494,Cellpose-SAM fine-tuned
+U00932,Cellpose-SAM fine-tuned
+U01627,Cellpose-SAM fine-tuned
+U00309,Cellpose-SAM fine-tuned
+U01113,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01580,Cellpose-SAM fine-tuned
+U00440,Cellpose-SAM fine-tuned
+U00515,Cellpose-SAM fine-tuned
+U01607,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01158,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01064,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned + REFINED TIER1
+U00539,Cellpose-SAM fine-tuned
+U01138,Cellpose-SAM fine-tuned
+U00769,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01354,Cellpose-SAM fine-tuned
+U00154,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01783,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F2-tuned
+U01791,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F2-tuned
+U01849,Cellpose-SAM fine-tuned
+U01148,Cellpose-SAM fine-tuned
+U00722,Cellpose-SAM fine-tuned
+U01685,Cellpose-SAM fine-tuned
+U00275,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01146,Cellpose-SAM fine-tuned
+U00586,Cellpose-SAM fine-tuned
+U00875,Cellpose-SAM fine-tuned
+U01341,Cellpose-SAM fine-tuned
+U01439,Cellpose-SAM fine-tuned
+U01540,Cellpose-SAM fine-tuned
+U01151,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00969,Cellpose-SAM fine-tuned
+U01412,Cellpose-SAM fine-tuned
+U00426,Cellpose-SAM fine-tuned
+U00559,Cellpose-SAM fine-tuned
+U01063,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned
+U01002,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01372,Cellpose-SAM fine-tuned
+U00411,Cellpose-SAM fine-tuned
+U01737,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00483,Cellpose-SAM fine-tuned
+U01312,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00966,Cellpose-SAM fine-tuned
+U01410,Cellpose-SAM fine-tuned
+U01000,Cellpose-SAM fine-tuned
+U00620,Cellpose-SAM fine-tuned
+U00809,Cellpose-SAM fine-tuned
+U01313,Cellpose-SAM fine-tuned
+U01814,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01208,Cellpose-SAM fine-tuned
+U00069,Cellpose-SAM fine-tuned
+U00014,Cellpose-SAM fine-tuned
+U00035,Cellpose-SAM fine-tuned
+U00621,Cellpose-SAM fine-tuned
+U00390,Cellpose-SAM fine-tuned
+U01450,Cellpose-SAM fine-tuned
+U01141,Cellpose-SAM fine-tuned
+U00202,Cellpose-SAM fine-tuned
+U01492,Cellpose-SAM fine-tuned
+U00535,Cellpose-SAM fine-tuned
+U00452,Cellpose-SAM fine-tuned
+U01638,Cellpose-SAM fine-tuned
+U00840,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00002,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned + REFINED TIER1
+U00716,Cellpose-SAM fine-tuned
+U00512,Cellpose-SAM fine-tuned
+U00795,Cellpose-SAM fine-tuned
+U00297,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00995,Cellpose-SAM fine-tuned
+U00385,Cellpose-SAM fine-tuned
+U01034,Cellpose-SAM fine-tuned
+U00929,Cellpose-SAM fine-tuned
+U01832,Cellpose-SAM fine-tuned
+U00781,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00522,Cellpose-SAM fine-tuned
+U01592,Cellpose-SAM fine-tuned
+U00484,Cellpose-SAM fine-tuned
+U00492,Cellpose-SAM fine-tuned
+U00773,Cellpose-SAM fine-tuned
+U01493,Cellpose-SAM fine-tuned
+U00829,Cellpose-SAM fine-tuned
+U00406,Cellpose-SAM fine-tuned
+U01663,Cellpose-SAM fine-tuned
+U01843,Cellpose-SAM fine-tuned
+U00904,Cellpose-SAM fine-tuned
+U01674,Cellpose-SAM fine-tuned
+U00326,Cellpose-SAM fine-tuned
+U00923,Cellpose-SAM fine-tuned
+U01505,Cellpose-SAM fine-tuned
+U01134,Cellpose-SAM fine-tuned
+U00894,Cellpose-SAM fine-tuned
+U00269,Cellpose-SAM fine-tuned
+U00077,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00099,Cellpose-SAM fine-tuned
+U00678,Cellpose-SAM fine-tuned
+U00455,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00302,Cellpose-SAM fine-tuned
+U00526,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00564,Cellpose-SAM fine-tuned
+U01840,Cellpose-SAM fine-tuned
+U00503,Cellpose-SAM fine-tuned
+U00598,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01329,Cellpose-SAM fine-tuned
+U00983,Cellpose-SAM fine-tuned
+U01218,Cellpose-SAM fine-tuned
+U00695,Cellpose-SAM fine-tuned
+U00710,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01481,Cellpose-SAM fine-tuned
+U00597,Cellpose-SAM fine-tuned
+U01598,Cellpose-SAM fine-tuned
+U00675,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00888,Cellpose-SAM fine-tuned
+U01397,Cellpose-SAM fine-tuned
+U01345,Cellpose-SAM fine-tuned
+U00026,Cellpose-SAM fine-tuned
+U01404,Cellpose-SAM fine-tuned
+U00772,Cellpose-SAM fine-tuned
+U00078,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00660,Cellpose-SAM fine-tuned
+U00553,Cellpose-SAM fine-tuned
+U01252,Cellpose-SAM fine-tuned
+U00991,Cellpose-SAM fine-tuned
+U00348,Cellpose-SAM fine-tuned
+U00684,Cellpose-SAM fine-tuned
+U00534,Cellpose-SAM fine-tuned
+U01594,Cellpose-SAM fine-tuned
+U01755,Cellpose-SAM fine-tuned
+U01098,Cellpose-SAM fine-tuned
+U00952,Cellpose-SAM fine-tuned
+U00703,Cellpose-SAM fine-tuned
+U00332,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01525,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01734,Cellpose-SAM fine-tuned
+U01827,Cellpose-SAM fine-tuned
+U00688,Cellpose-SAM fine-tuned
+U00213,Cellpose-SAM fine-tuned
+U01384,Cellpose-SAM fine-tuned
+U00778,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00555,Cellpose-SAM fine-tuned
+U00743,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01267,Cellpose-SAM fine-tuned
+U00996,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned + REFINED TIER1
+U00941,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01125,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned + REFINED TIER1
+U00373,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01851,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01608,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01490,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00284,Cellpose-SAM fine-tuned
+U01369,Cellpose-SAM fine-tuned
+U00234,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F2-tuned
+U01297,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F2-tuned
+U00502,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00124,Cellpose-SAM fine-tuned
+U01708,Cellpose-SAM fine-tuned
+U00669,Cellpose-SAM fine-tuned
+U01175,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00090,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F2-tuned
+U00589,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01441,Cellpose-SAM fine-tuned
+U01326,Cellpose-SAM fine-tuned
+U00151,Cellpose-SAM fine-tuned
+U01436,Cellpose-SAM fine-tuned
+U01246,Cellpose-SAM fine-tuned
+U00295,Cellpose-SAM fine-tuned
+U01488,Cellpose-SAM fine-tuned
+U00906,Cellpose-SAM fine-tuned
+U00817,Cellpose-SAM fine-tuned
+U00845,Cellpose-SAM fine-tuned
+U00603,Cellpose-SAM fine-tuned
+U00149,Cellpose-SAM fine-tuned
+U01315,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01606,Cellpose-SAM fine-tuned
+U00441,Cellpose-SAM fine-tuned
+U00368,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00644,Cellpose-SAM fine-tuned
+U00480,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01254,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01692,Cellpose-SAM fine-tuned
+U00794,Cellpose-SAM fine-tuned
+U01696,Cellpose-SAM fine-tuned
+U01504,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00973,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00574,Cellpose-SAM fine-tuned
+U01339,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00812,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01679,Cellpose-SAM fine-tuned
+U01756,Cellpose-SAM fine-tuned
+U01643,Cellpose-SAM fine-tuned
+U00687,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F2-tuned
+U01049,Cellpose-SAM fine-tuned
+U00464,Cellpose-SAM fine-tuned
+U00113,Cellpose-SAM fine-tuned
+U00478,Cellpose-SAM fine-tuned
+U00658,Cellpose-SAM fine-tuned
+U01542,Cellpose-SAM fine-tuned
+U01451,Cellpose-SAM fine-tuned
+U00984,Cellpose-SAM fine-tuned
+U01144,Cellpose-SAM fine-tuned
+U00981,Cellpose-SAM fine-tuned
+U00833,Cellpose-SAM fine-tuned
+U01782,Cellpose-SAM fine-tuned
+U01531,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01196,Cellpose-SAM fine-tuned
+U00997,Cellpose-SAM fine-tuned
+U00198,Cellpose-SAM fine-tuned
+U01529,Cellpose-SAM fine-tuned
+U00054,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00758,Cellpose-SAM fine-tuned
+U01536,Cellpose-SAM fine-tuned
+U00518,Cellpose-SAM fine-tuned
+U00990,Cellpose-SAM fine-tuned
+U01084,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01556,Cellpose-SAM fine-tuned
+U01690,Cellpose-SAM fine-tuned
+U00378,Cellpose-SAM fine-tuned
+U00590,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01327,Cellpose-SAM fine-tuned
+U00605,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00913,Cellpose-SAM fine-tuned
+U00901,Cellpose-SAM fine-tuned
+U00948,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00065,Cellpose-SAM fine-tuned
+U01023,Cellpose-SAM fine-tuned
+U01605,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01311,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01278,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01419,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01338,Cellpose-SAM fine-tuned
+U00362,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00111,Cellpose-SAM fine-tuned
+U00877,Cellpose-SAM fine-tuned
+U01207,Cellpose-SAM fine-tuned
+U01188,Cellpose-SAM fine-tuned
+U00988,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00720,Cellpose-SAM fine-tuned
+U00577,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F2-tuned
+U00768,Cellpose-SAM fine-tuned
+U01164,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F2-tuned
+U01374,Cellpose-SAM fine-tuned
+U01274,Cellpose-SAM fine-tuned
+U00273,Cellpose-SAM fine-tuned
+U00170,Cellpose-SAM fine-tuned
+U01511,Cellpose-SAM fine-tuned
+U00847,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01076,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01351,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00129,Cellpose-SAM fine-tuned
+U00912,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01370,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00673,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00079,Cellpose-SAM fine-tuned
+U01748,Cellpose-SAM fine-tuned
+U01322,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U00082,Cellpose-SAM fine-tuned
+U00917,Cellpose-SAM fine-tuned
+U01524,Cellpose-SAM fine-tuned
+U00752,Cellpose-SAM fine-tuned
+U00921,Cellpose-SAM fine-tuned
+U01444,Cellpose-SAM fine-tuned
+U01373,Cellpose-SAM fine-tuned
+U01155,Cellpose-SAM fine-tuned
+U01204,Cellpose-SAM fine-tuned
+U00369,Cellpose-SAM fine-tuned
+U00007,Cellpose-SAM fine-tuned
+U01261,Cellpose-SAM fine-tuned
+U00121,Cellpose-SAM fine-tuned
+U01349,Cellpose-SAM fine-tuned
+U00764,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01628,Cellpose-SAM fine-tuned + Cellpose-SAM zero-shot F1-tuned + Cellpose-SAM zero-shot F2-tuned
+U01763,Cellpose-SAM fine-tuned
+U01381,Cellpose-SAM fine-tuned
+U00003,Cellpose-SAM fine-tuned
+U00908,Cellpose-SAM fine-tuned
+U01641,Cellpose-SAM fine-tuned

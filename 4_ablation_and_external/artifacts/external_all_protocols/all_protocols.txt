@@ -1,0 +1,50 @@
+All methods, all protocols, external XGB_UNetFuse frames. Methods with points: old, tier1, centre, cp_finetuned. Published model: its saved per-image counts.
+
+=== C. Ruler of the RGC paper (strict 25 px, rescue 45 px, border 35 px, interior additional), cells; animal-level 95% intervals ===
+-- set test
+Centre-heat-map baseline                     missed   4174 additional   5639 recall  92.00 precision  89.48 F1  90.72 F2  91.48 [90.46, 92.39]
+Cellpose-SAM fine-tuned                      missed   5479 additional   5122 recall  89.50 precision  90.11 F1  89.80 F2  89.62 [88.46, 90.54]
+Ours, OLD                                    missed   7455 additional   2913 recall  85.71 precision  93.88 F1  89.61 F2  87.23 [85.54, 88.66]
+Ours, TIER1                                  missed   4495 additional   4171 recall  91.38 precision  91.95 F1  91.67 F2  91.50 [90.46, 92.42]
+-- set train
+Centre-heat-map baseline                     missed  18679 additional  28226 recall  92.58 precision  89.20 F1  90.86 F2  91.88 [91.06, 92.61]
+Cellpose-SAM fine-tuned                      missed  25725 additional  23969 recall  89.78 precision  90.41 F1  90.09 F2  89.90 [88.88, 90.77]
+Ours, OLD                                    missed  35199 additional  13802 recall  86.02 precision  94.01 F1  89.83 F2  87.50 [86.05, 88.77]
+Ours, TIER1                                  missed  20774 additional  20141 recall  91.75 precision  91.98 F1  91.86 F2  91.79 [90.96, 92.53]
+
+=== D. Count against the manual count, all detections counted ===
+-- set test
+Centre-heat-map baseline                     n  156 net    +3115 pooled bias  +5.96% MAE  28.8 MAPE  9.62% ICC 0.942 BA +7.70 (-18.1, +33.5)
+Cellpose-SAM fine-tuned                      n  156 net      +22 pooled bias  +0.04% MAE  20.1 MAPE  5.64% ICC 0.958 BA +0.51 (-16.4, +17.5)
+Ours, OLD                                    n  156 net    -3963 pooled bias  -7.58% MAE  29.8 MAPE  8.33% ICC 0.896 BA -5.86 (-27.8, +16.1)
+XGB-UNetFuse (published, trained on train)   n  156 net    -1294 pooled bias  -2.48% MAE  23.8 MAPE  7.69% ICC 0.946 BA +0.04 (-24.2, +24.3)
+Ours, TIER1                                  n  156 net    +1027 pooled bias  +1.97% MAE  20.2 MAPE  6.60% ICC 0.962 BA +3.45 (-20.5, +27.4)
+-- set train
+Centre-heat-map baseline                     n  737 net   +17733 pooled bias  +7.02% MAE  29.6 MAPE  9.78% ICC 0.940 BA +8.55 (-16.0, +33.1)
+Cellpose-SAM fine-tuned                      n  737 net     -140 pooled bias  -0.06% MAE  18.7 MAPE  5.30% ICC 0.966 BA +0.28 (-15.1, +15.6)
+Ours, OLD                                    n  737 net   -18945 pooled bias  -7.50% MAE  28.3 MAPE  7.70% ICC 0.910 BA -6.11 (-25.5, +13.2)
+XGB-UNetFuse (published, trained on train)   n  737 net    -6122 pooled bias  -2.43% MAE  22.7 MAPE  7.31% ICC 0.944 BA -0.20 (-26.1, +25.7)
+Ours, TIER1                                  n  737 net    +5862 pooled bias  +2.32% MAE  18.9 MAPE  6.10% ICC 0.970 BA +3.49 (-17.8, +24.7)
+-- set eval
+Centre-heat-map baseline                     n   30 net     +761 pooled bias  +7.78% MAE  29.8 MAPE  9.02% ICC 0.920 BA +7.58 (-12.1, +27.3)
+Cellpose-SAM fine-tuned                      n   30 net     +379 pooled bias  +3.88% MAE  22.0 MAPE  6.72% ICC 0.938 BA +3.35 (-18.2, +24.9)
+Ours, OLD                                    n   30 net      -94 pooled bias  -0.96% MAE  15.3 MAPE  4.84% ICC 0.956 BA -1.02 (-19.0, +17.0)
+XGB-UNetFuse (published, trained on train)   n   30 net      +98 pooled bias  +1.00% MAE  17.5 MAPE  5.65% ICC 0.954 BA +1.57 (-16.5, +19.6)
+Ours, TIER1                                  n   30 net     +576 pooled bias  +5.89% MAE  25.0 MAPE  7.40% ICC 0.931 BA +5.45 (-14.9, +25.8)
+
+=== A. BSPC protocol, detection (40 px, means over images) and B. BSPC protocol, counts (AAE, ASE positive = under-estimation) ===
+-- set test   published: J 0.7629 P 0.8704 R 0.8617 F1 0.8636; AAE 7.71; ASE C/M/P [1.99, 2.15, -4.14]
+Ours, OLD                                    J 0.7953 P 0.9147 R 0.8588 F1 0.8830 | AAE 8.33 | ASE +8.10 / +6.59 / +3.03
+Ours, TIER1                                  J 0.8181 P 0.8871 R 0.9123 F1 0.8975 | AAE 6.60 | ASE -3.60 / -2.57 / -4.22
+Centre-heat-map baseline                     J 0.8010 P 0.8603 R 0.9194 F1 0.8867 | AAE 9.62 | ASE -7.86 / -6.95 / -8.33
+Cellpose-SAM fine-tuned                      J 0.8062 P 0.8903 R 0.8940 F1 0.8905 | AAE 5.64 | ASE -0.23 / -1.07 / -0.20
+-- set train   published: J 0.7634 P 0.8711 R 0.8603 F1 0.8632; AAE 7.35; ASE C/M/P [3.29, 1.84, -4.37]
+Ours, OLD                                    J 0.8004 P 0.9178 R 0.8617 F1 0.8867 | AAE 7.70 | ASE +8.30 / +7.12 / +3.04
+Ours, TIER1                                  J 0.8212 P 0.8873 R 0.9156 F1 0.8998 | AAE 6.10 | ASE -2.67 / -2.93 / -4.82
+Centre-heat-map baseline                     J 0.8020 P 0.8568 R 0.9246 F1 0.8876 | AAE 9.78 | ASE -7.03 / -7.63 / -10.90
+Cellpose-SAM fine-tuned                      J 0.8096 P 0.8928 R 0.8959 F1 0.8931 | AAE 5.30 | ASE -0.04 / -0.57 / -0.21
+
+Published model: AAE and ASE recomputed from its per-image files against its Table 6 (ASE = 100 (gt - pred) / gt, positive = under-estimation)
+train n  737 AAE recomputed 7.31 (Table 6: 7.35); ASE C/M/P recomputed +3.28 / +1.85 / -4.34 (Table 6: [3.29, 1.84, -4.37])
+test  n  156 AAE recomputed 7.69 (Table 6: 7.71); ASE C/M/P recomputed +1.97 / +2.15 / -4.13 (Table 6: [1.99, 2.15, -4.14])
+eval  n   30 AAE recomputed 5.65 (Table 6: 5.64); ASE C/M/P recomputed -2.33 / -1.19 / -0.68 (Table 6: [7.66, 3.15, 5.47])

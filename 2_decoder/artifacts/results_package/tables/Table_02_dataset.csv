@@ -1,0 +1,5 @@
+Region,Images,Animals,Annotated cells (total),Annotated cells per image: mean (min - max)
+Overall,264,11,"84,237",319.1  (96 - 601)
+Central,88,11,"36,039",409.5  (178 - 601)
+Middle,88,11,"29,530",335.6  (145 - 566)
+Peripheral,88,11,"18,668",212.1  (96 - 474)

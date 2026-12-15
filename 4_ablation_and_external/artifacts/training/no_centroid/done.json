@@ -1,0 +1,7 @@
+{
+  "variant": "no_centroid",
+  "epochs": 15,
+  "training_seconds_all_epochs": 5638.749135732651,
+  "training_hours_all_epochs": 1.5663192043701808,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER"
+}

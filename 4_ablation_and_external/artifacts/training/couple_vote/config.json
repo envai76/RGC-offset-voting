@@ -1,0 +1,10 @@
+{
+  "variant": "couple_vote",
+  "epochs": 15,
+  "loss": {
+    "vote": 1.0
+  },
+  "steps_per_epoch": 4096,
+  "source": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\offset_scale_v2",
+  "note": "vote map from mask x offset, fixed spread, compared with the centre map"
+}

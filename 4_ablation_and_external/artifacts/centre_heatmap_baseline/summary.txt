@@ -1,0 +1,7 @@
+Centre-heat-map baseline, test = RGC-Structured-2 (cells)
+        method  missed  extra_interior  recall  precision    F1    F2
+centre_heatmap    1004            5506   98.81       93.8 96.24 97.76
+
+tuned on the tuning animals: {"threshold": 0.4, "peak_distance": 9, "tuning_F2": 97.72943022647577, "tuning_F1": 96.39325466966035, "tuning_missed": 417, "tuning_extra_interior": 1848, "edge_of_grid": []}
+
+For comparison (same ruler): TIER1 1,128 missed / 4,057 extra, F2 97.98; OLD 3,010 / 2,825, F2 96.47.

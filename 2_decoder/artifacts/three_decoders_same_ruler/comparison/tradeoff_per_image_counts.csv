@@ -1,0 +1,4 @@
+B_tested,A_reference,images,fewer misses & fewer extra,fewer misses & more extra,more misses & fewer extra,more misses & more extra,no change in one of the two,images_recovered_ge_extra,images_FN_better,images_FN_worse,images_FN_same
+tier1,old,264,3,215,0,0,46,190,250,0,14
+tier1_refined,old,264,3,219,0,0,42,187,250,0,14
+tier1_refined,tier1,264,0,10,0,1,253,206,29,1,234

@@ -1,0 +1,125 @@
+decoder,level,reference,metric,value,lo,hi,frames
+old,cell,dots,recall,85.9621985775923,84.22472217055052,87.4441615568027,893
+old,cell,dots,precision,93.98584438903103,93.43887880200188,94.55568933053495,893
+old,cell,dots,F1,89.79513959316698,88.84549686799404,90.60769499857666,893
+old,cell,dots,F2,87.45542635010027,86.02096129425655,88.67736503906241,893
+old,cell,dots,TP,261197.0,,,893
+old,cell,dots,missed,42654.0,,,893
+old,cell,dots,additional_interior,16714.0,,,893
+old,count,manual count,net_error_cells,-23002.0,,,923
+old,count,manual count,pooled_bias_pct,-7.314343133700927,-9.371163509861153,-5.493022376058725,923
+old,count,manual count,MAE_cells,28.132177681473458,22.484392488661378,34.70980800375978,923
+old,count,manual count,MAPE_pct,7.716518570721604,6.420595905021256,9.207292631945991,923
+old,count,manual count,RMSE_cells,44.73659516449864,,,923
+old,count,manual count,accuracy_pct,92.2834814292784,,,923
+old,count,manual count,pearson_r,0.9427620729941878,0.9206317604244102,0.9652131264459977,923
+old,count,manual count,R2,0.8888003262762982,,,923
+old,count,manual count,ICC21,0.9088190230886,,,923
+old,count,manual count,BA_bias_pct,-5.899017835193083,,,923
+old,count,manual count,BA_lower_pct,-25.73675864152112,,,923
+old,count,manual count,BA_upper_pct,13.938722971134956,,,923
+old,count,annotated dots,net_error_cells,-22060.0,,,893
+old,count,annotated dots,pooled_bias_pct,-7.260137369960935,-9.285990454862295,-5.460461018669854,893
+old,count,annotated dots,MAE_cells,27.74020156774916,21.990132067034274,34.33338663565903,893
+old,count,annotated dots,MAPE_pct,7.603578346452474,6.298296316716957,9.097331615931223,893
+old,count,annotated dots,RMSE_cells,44.47156445182509,,,893
+old,count,annotated dots,accuracy_pct,92.39642165354752,,,893
+old,count,annotated dots,pearson_r,0.9437378584644951,0.9212345198718519,0.9664098694493732,893
+old,count,annotated dots,R2,0.8906411454991514,,,893
+old,count,annotated dots,ICC21,0.9100932695383579,,,893
+old,count,annotated dots,BA_bias_pct,-5.809326135912512,,,893
+old,count,annotated dots,BA_lower_pct,-25.535434717604424,,,893
+old,count,annotated dots,BA_upper_pct,13.916782445779402,,,893
+tier1,cell,dots,recall,91.68375289204248,90.67988194062215,92.57659863502641,893
+tier1,cell,dots,precision,91.97403695046418,91.24696521307389,92.73478067092,893
+tier1,cell,dots,F1,91.82866551406444,91.17573702411549,92.42928426178204,893
+tier1,cell,dots,F2,91.74166302223018,90.89121403091721,92.47121400775717,893
+tier1,cell,dots,TP,278582.0,,,893
+tier1,cell,dots,missed,25269.0,,,893
+tier1,cell,dots,additional_interior,24310.0,,,893
+tier1,count,manual count,net_error_cells,7465.0,,,923
+tier1,count,manual count,pooled_bias_pct,2.3737749540508397,0.9651857031670299,3.7358564373627074,923
+tier1,count,manual count,MAE_cells,19.301191765980498,16.658344188739324,22.46996028856727,923
+tier1,count,manual count,MAPE_pct,6.224007580395645,5.061606833938525,7.579414234744893,923
+tier1,count,manual count,RMSE_cells,27.827611252058023,,,923
+tier1,count,manual count,accuracy_pct,93.77599241960435,,,923
+tier1,count,manual count,pearson_r,0.9700876383507702,0.9600451421069445,0.9800104612656604,923
+tier1,count,manual count,R2,0.9410700260809747,,,923
+tier1,count,manual count,ICC21,0.9672907607417955,,,923
+tier1,count,manual count,BA_bias_pct,3.5455900981415,,,923
+tier1,count,manual count,BA_lower_pct,-18.13432547010785,,,923
+tier1,count,manual count,BA_upper_pct,25.22550566639085,,,923
+tier1,count,annotated dots,net_error_cells,7737.0,,,893
+tier1,count,annotated dots,pooled_bias_pct,2.5463138182859364,1.1692696399989786,3.8438572298126785,893
+tier1,count,annotated dots,MAE_cells,19.37178051511758,16.800596215374252,22.576640012211733,893
+tier1,count,annotated dots,MAPE_pct,6.267300194030149,5.153606921049094,7.5401888741906475,893
+tier1,count,annotated dots,RMSE_cells,27.609722065236312,,,893
+tier1,count,annotated dots,accuracy_pct,93.73269980596984,,,893
+tier1,count,annotated dots,pearson_r,0.9711178737384192,0.9604905451086783,0.9810577749379136,893
+tier1,count,annotated dots,R2,0.9430699246942282,,,893
+tier1,count,annotated dots,ICC21,0.9679150054658014,,,893
+tier1,count,annotated dots,BA_bias_pct,3.7616836876076145,,,893
+tier1,count,annotated dots,BA_lower_pct,-17.860509782657754,,,893
+tier1,count,annotated dots,BA_upper_pct,25.383877157872984,,,893
+cp_zeroshot,cell,dots,recall,85.23421018854636,82.56762676292911,87.50313082189662,893
+cp_zeroshot,cell,dots,precision,90.33908769677795,89.32460914075781,91.28638317264085,893
+cp_zeroshot,cell,dots,F1,87.71243556657387,86.05561366327537,89.08183991638624,893
+cp_zeroshot,cell,dots,F2,86.20850351344964,83.95258429386075,88.09770245428015,893
+cp_zeroshot,cell,dots,TP,258985.0,,,893
+cp_zeroshot,cell,dots,missed,44866.0,,,893
+cp_zeroshot,cell,dots,additional_interior,27696.0,,,893
+cp_zeroshot,count,manual count,net_error_cells,-10241.0,,,923
+cp_zeroshot,count,manual count,pooled_bias_pct,-3.2565076094353183,-6.145650035768396,-0.6903395437525164,923
+cp_zeroshot,count,manual count,MAE_cells,36.61213434452871,30.080359879912987,44.366554339293685,923
+cp_zeroshot,count,manual count,MAPE_pct,10.483834943738358,8.833940389286264,12.443668489642201,923
+cp_zeroshot,count,manual count,RMSE_cells,61.35270922768989,,,923
+cp_zeroshot,count,manual count,accuracy_pct,89.51616505626164,,,923
+cp_zeroshot,count,manual count,pearson_r,0.8574430372044843,0.8012111695159997,0.9063803760968534,923
+cp_zeroshot,count,manual count,R2,0.7352085620504507,,,923
+cp_zeroshot,count,manual count,ICC21,0.8522501026932905,,,923
+cp_zeroshot,count,manual count,BA_bias_pct,-2.267582248889495,,,923
+cp_zeroshot,count,manual count,BA_lower_pct,-34.048765812648085,,,923
+cp_zeroshot,count,manual count,BA_upper_pct,29.513601314869092,,,923
+cp_zeroshot,count,annotated dots,net_error_cells,-9725.0,,,893
+cp_zeroshot,count,annotated dots,pooled_bias_pct,-3.200581864137357,-6.072144254732074,-0.5935810901860611,893
+cp_zeroshot,count,annotated dots,MAE_cells,36.919372900335944,30.277958380822824,44.73969597733184,893
+cp_zeroshot,count,annotated dots,MAPE_pct,10.564526051340353,8.913773632327473,12.52184307884911,893
+cp_zeroshot,count,annotated dots,RMSE_cells,61.696154284748054,,,893
+cp_zeroshot,count,annotated dots,accuracy_pct,89.43547394865965,,,893
+cp_zeroshot,count,annotated dots,pearson_r,0.8566046119996812,0.800300170092398,0.9063416274414057,893
+cp_zeroshot,count,annotated dots,R2,0.7337714612991244,,,893
+cp_zeroshot,count,annotated dots,ICC21,0.8515034501719261,,,893
+cp_zeroshot,count,annotated dots,BA_bias_pct,-2.1979044541908865,,,893
+cp_zeroshot,count,annotated dots,BA_lower_pct,-34.1760518252866,,,893
+cp_zeroshot,count,annotated dots,BA_upper_pct,29.78024291690483,,,893
+cp_finetuned,cell,dots,recall,89.73049290606251,88.55198124967981,90.73160524887174,893
+cp_finetuned,cell,dots,precision,90.35945329692181,89.65039132180101,91.12319171697331,893
+cp_finetuned,cell,dots,F1,90.04387478595149,89.2958555371282,90.6883772108942,893
+cp_finetuned,cell,dots,F2,89.85558353217239,88.86767743833687,90.6775285149318,893
+cp_finetuned,cell,dots,TP,272647.0,,,893
+cp_finetuned,cell,dots,missed,31204.0,,,893
+cp_finetuned,cell,dots,additional_interior,29089.0,,,893
+cp_finetuned,count,manual count,net_error_cells,261.0,,,923
+cp_finetuned,count,manual count,pooled_bias_pct,0.08299467689313719,-1.4006125556837583,1.4921073974008052,923
+cp_finetuned,count,manual count,MAE_cells,19.069339111592633,16.794437676482453,21.66938619599578,923
+cp_finetuned,count,manual count,MAPE_pct,5.404660233962342,4.758149814330838,6.140827979932501,923
+cp_finetuned,count,manual count,RMSE_cells,29.69540202469821,,,923
+cp_finetuned,count,manual count,accuracy_pct,94.59533976603765,,,923
+cp_finetuned,count,manual count,pearson_r,0.9636954383280777,0.9529673400576022,0.9735742553489449,923
+cp_finetuned,count,manual count,R2,0.9287088978543457,,,923
+cp_finetuned,count,manual count,ICC21,0.9636770451303827,,,923
+cp_finetuned,count,manual count,BA_bias_pct,0.4194153098733389,,,923
+cp_finetuned,count,manual count,BA_lower_pct,-15.467577224689038,,,923
+cp_finetuned,count,manual count,BA_upper_pct,16.306407844435714,,,923
+cp_finetuned,count,annotated dots,net_error_cells,730.0,,,893
+cp_finetuned,count,annotated dots,pooled_bias_pct,0.24024933273216148,-1.2163558169899382,1.620345617231037,893
+cp_finetuned,count,annotated dots,MAE_cells,18.963045912653975,16.67718431999671,21.540139040603105,893
+cp_finetuned,count,annotated dots,MAPE_pct,5.361664882992821,4.760139394604201,6.036143897121773,893
+cp_finetuned,count,annotated dots,RMSE_cells,29.37112415163184,,,893
+cp_finetuned,count,annotated dots,accuracy_pct,94.63833511700717,,,893
+cp_finetuned,count,annotated dots,pearson_r,0.9646558576596009,0.9536111102488444,0.9746333412520283,893
+cp_finetuned,count,annotated dots,R2,0.9305609237169803,,,893
+cp_finetuned,count,annotated dots,ICC21,0.9646144096186069,,,893
+cp_finetuned,count,annotated dots,BA_bias_pct,0.5929913102211766,,,893
+cp_finetuned,count,annotated dots,BA_lower_pct,-14.92102631002447,,,893
+cp_finetuned,count,annotated dots,BA_upper_pct,16.107008930466822,,,893

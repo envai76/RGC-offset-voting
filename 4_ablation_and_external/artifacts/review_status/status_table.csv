@@ -1,0 +1,6 @@
+method,additional,accepted,rejected,pending,accepted_pct_of_all,rejected_pct_of_all,pending_pct_of_all,accepted_pct_of_decided
+OLD,2825,2365,390,70,83.72,13.81,2.48,85.84
+TIER1,4057,3233,824,0,79.69,20.31,0.0,79.69
+Centre heat map,5506,3048,713,1745,55.36,12.95,31.69,81.04
+Cellpose-SAM zero-shot (F2),5176,2346,223,2607,45.32,4.31,50.37,91.32
+Cellpose-SAM fine-tuned,6135,2820,477,2838,45.97,7.78,46.26,85.53

@@ -1,0 +1,8 @@
+{
+  "variant": "full",
+  "epochs": 15,
+  "loss": {},
+  "steps_per_epoch": 4096,
+  "source": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\offset_scale_v2",
+  "note": "control: loss of method 08"
+}

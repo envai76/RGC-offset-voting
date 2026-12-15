@@ -1,0 +1,29 @@
+Region,Measure,Unit,OLD,TIER1,REFINED,TIER1 - OLD,verdict,REFINED - OLD,verdict ,REFINED - TIER1,verdict  
+Overall,Missed cells (FN),cells per image,11.40,4.27,4.15,"-7.13 [-8.74, -5.77]",better,"-7.25 [-8.94, -5.84]",better,"-0.12 [-0.20, -0.05]",better (tiny)
+Overall,"Missed cells, % of annotations",% of annotated cells,3.57,1.34,1.30,"-2.23 [-2.64, -1.87]",better,"-2.27 [-2.69, -1.89]",better,"-0.04 [-0.06, -0.02]",better (tiny)
+Overall,"Extra detections, interior (FP)",cells per image,10.70,15.37,15.67,"+4.67 [+3.88, +5.66]",worse,"+4.97 [+4.16, +5.99]",worse,"+0.30 [+0.23, +0.38]",worse (tiny)
+Overall,"Extras, % of counted detections",% of detections,3.36,4.65,4.74,"+1.29 [+1.09, +1.50]",worse,"+1.38 [+1.18, +1.59]",worse,"+0.09 [+0.07, +0.10]",worse (tiny)
+Overall,Count error per image (absolute),cells per image,11.06,13.51,13.78,"+2.45 [-2.16, +6.46]",no clear difference,"+2.71 [-1.99, +6.80]",no clear difference,"+0.27 [+0.12, +0.39]",worse (tiny)
+Overall,Total count off annotation (absolute),% of annotation total,0.22,3.48,3.61,"+3.26 [-0.51, +3.90]",no clear difference,"+3.39 [-0.37, +4.04]",no clear difference,"+0.13 [+0.10, +0.17]",worse (tiny)
+Overall,Total count vs annotation (signed),% of annotation total,-0.22,3.48,3.61,"+3.70 [+3.40, +3.99]",higher,"+3.83 [+3.51, +4.15]",higher,"+0.13 [+0.10, +0.17]",higher (tiny)
+Central,Missed cells (FN),cells per image,17.35,6.61,6.35,"-10.74 [-13.44, -8.38]",better,"-11.00 [-13.86, -8.50]",better,"-0.26 [-0.44, -0.11]",better (tiny)
+Central,"Missed cells, % of annotations",% of annotated cells,4.24,1.61,1.55,"-2.62 [-3.14, -2.12]",better,"-2.69 [-3.24, -2.15]",better,"-0.06 [-0.10, -0.03]",better (tiny)
+Central,"Extra detections, interior (FP)",cells per image,18.50,26.44,26.95,"+7.94 [+6.45, +9.49]",worse,"+8.45 [+6.95, +10.05]",worse,"+0.51 [+0.43, +0.60]",worse
+Central,"Extras, % of counted detections",% of detections,4.50,6.16,6.27,"+1.65 [+1.34, +1.97]",worse,"+1.76 [+1.44, +2.09]",worse,"+0.11 [+0.09, +0.13]",worse (tiny)
+Central,Count error per image (absolute),cells per image,18.69,23.56,23.99,"+4.86 [-3.24, +11.92]",no clear difference,"+5.30 [-3.08, +12.56]",no clear difference,"+0.43 [+0.03, +0.73]",worse (tiny)
+Central,Total count off annotation (absolute),% of annotation total,0.28,4.84,5.03,"+4.56 [-0.54, +4.87]",no clear difference,"+4.75 [-0.33, +5.07]",no clear difference,"+0.19 [+0.14, +0.23]",worse (tiny)
+Central,Total count vs annotation (signed),% of annotation total,0.28,4.84,5.03,"+4.56 [+4.19, +4.94]",higher,"+4.75 [+4.34, +5.15]",higher,"+0.19 [+0.14, +0.23]",higher (tiny)
+Middle,Missed cells (FN),cells per image,10.77,3.58,3.51,"-7.19 [-8.75, -5.94]",better,"-7.26 [-8.84, -5.98]",better,"-0.07 [-0.15, +0.00]",no clear difference
+Middle,"Missed cells, % of annotations",% of annotated cells,3.21,1.07,1.05,"-2.14 [-2.56, -1.80]",better,"-2.16 [-2.59, -1.81]",better,"-0.02 [-0.04, +0.00]",no clear difference
+Middle,"Extra detections, interior (FP)",cells per image,10.15,14.09,14.36,"+3.94 [+3.09, +4.95]",worse,"+4.22 [+3.28, +5.31]",worse,"+0.27 [+0.15, +0.42]",worse (tiny)
+Middle,"Extras, % of counted detections",% of detections,3.03,4.07,4.15,"+1.04 [+0.85, +1.25]",worse,"+1.12 [+0.91, +1.34]",worse,"+0.07 [+0.04, +0.11]",worse (tiny)
+Middle,Count error per image (absolute),cells per image,9.47,12.35,12.58,"+2.89 [-1.41, +6.69]",no clear difference,"+3.11 [-1.33, +7.02]",no clear difference,"+0.23 [+0.07, +0.38]",worse (tiny)
+Middle,Total count off annotation (absolute),% of annotation total,0.19,3.13,3.23,"+2.95 [-0.20, +3.54]",no clear difference,"+3.05 [-0.10, +3.65]",no clear difference,"+0.10 [+0.06, +0.16]",worse (tiny)
+Middle,Total count vs annotation (signed),% of annotation total,-0.19,3.13,3.23,"+3.32 [+2.99, +3.68]",higher,"+3.42 [+3.07, +3.79]",higher,"+0.10 [+0.06, +0.16]",higher (tiny)
+Peripheral,Missed cells (FN),cells per image,6.08,2.62,2.59,"-3.45 [-4.81, -2.33]",better,"-3.49 [-4.85, -2.35]",better,"-0.03 [-0.07, +0.00]",no clear difference
+Peripheral,"Missed cells, % of annotations",% of annotated cells,2.87,1.24,1.22,"-1.63 [-1.95, -1.26]",better,"-1.64 [-1.97, -1.27]",better,"-0.02 [-0.03, +0.00]",no clear difference
+Peripheral,"Extra detections, interior (FP)",cells per image,3.45,5.57,5.69,"+2.11 [+1.51, +2.83]",worse,"+2.24 [+1.59, +3.01]",worse,"+0.12 [+0.03, +0.25]",worse (tiny)
+Peripheral,"Extras, % of counted detections",% of detections,1.65,2.59,2.65,"+0.94 [+0.75, +1.13]",worse,"+1.00 [+0.79, +1.19]",worse,"+0.06 [+0.02, +0.11]",worse (tiny)
+Peripheral,Count error per image (absolute),cells per image,5.03,4.62,4.76,"-0.41 [-2.09, +1.24]",no clear difference,"-0.27 [-1.89, +1.36]",no clear difference,"+0.14 [+0.03, +0.27]",worse (tiny)
+Peripheral,Total count off annotation (absolute),% of annotation total,1.24,1.39,1.46,"+0.15 [-1.50, +1.65]",no clear difference,"+0.22 [-1.41, +1.71]",no clear difference,"+0.07 [+0.02, +0.13]",worse (tiny)
+Peripheral,Total count vs annotation (signed),% of annotation total,-1.24,1.39,1.46,"+2.62 [+2.11, +3.09]",higher,"+2.70 [+2.16, +3.18]",higher,"+0.07 [+0.02, +0.13]",higher (tiny)

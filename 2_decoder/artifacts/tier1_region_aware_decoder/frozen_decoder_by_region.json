@@ -1,0 +1,62 @@
+{
+  "checkpoint_path": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\08_geometry_consistent_finetune\\latest.pth",
+  "checkpoint_epoch": 40,
+  "weights": "ema_state_dict",
+  "decoder_type": "tier1_region_aware_local_threshold_local_merge_tta",
+  "tta_modes": [
+    "none",
+    "h",
+    "v",
+    "hv"
+  ],
+  "match_tolerance_px": 25.0,
+  "fbeta": 2.0,
+  "calibration_animals": [
+    "15",
+    "20",
+    "23",
+    "47"
+  ],
+  "calibration_images": 96,
+  "by_region": {
+    "C": {
+      "mask_threshold": 0.35,
+      "std_factor": 2.0,
+      "peak_distance": 5,
+      "merge_factor": 0.3,
+      "threshold_window": 64,
+      "calibration_score": 0.9572404806279076,
+      "calibration_precision": 0.9076215789095611,
+      "calibration_recall": 0.9705046470543053,
+      "calibration_TP": 12635,
+      "calibration_FP": 1286,
+      "calibration_FN": 384
+    },
+    "M": {
+      "mask_threshold": 0.45,
+      "std_factor": 2.0,
+      "peak_distance": 7,
+      "merge_factor": 0.3,
+      "threshold_window": 96,
+      "calibration_score": 0.9598139861367027,
+      "calibration_precision": 0.917624360372452,
+      "calibration_recall": 0.9709746138824783,
+      "calibration_TP": 10939,
+      "calibration_FP": 982,
+      "calibration_FN": 327
+    },
+    "P": {
+      "mask_threshold": 0.45,
+      "std_factor": 2.0,
+      "peak_distance": 7,
+      "merge_factor": 0.3,
+      "threshold_window": 64,
+      "calibration_score": 0.9469497663189824,
+      "calibration_precision": 0.9115149709518844,
+      "calibration_recall": 0.9562431629942179,
+      "calibration_TP": 6119,
+      "calibration_FP": 594,
+      "calibration_FN": 280
+    }
+  }
+}

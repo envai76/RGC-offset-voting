@@ -1,0 +1,32 @@
+{
+  "checkpoint_path": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\08_geometry_consistent_finetune\\latest.pth",
+  "checkpoint_epoch": 40,
+  "weights": "ema_state_dict",
+  "decoder_type": "tier1_recall_oriented_local_threshold_local_merge_tta",
+  "tta_modes": [
+    "none",
+    "h",
+    "v",
+    "hv"
+  ],
+  "mask_threshold": 0.35,
+  "std_factor": 2.0,
+  "peak_distance": 5,
+  "merge_factor": 0.3,
+  "threshold_window": 64,
+  "match_tolerance_px": 25.0,
+  "fbeta": 2.0,
+  "calibration_animals": [
+    "15",
+    "20",
+    "23",
+    "47"
+  ],
+  "calibration_images": 96,
+  "calibration_score": 0.9558922883891516,
+  "calibration_precision": 0.909207748095107,
+  "calibration_recall": 0.9683222526398123,
+  "calibration_TP": 29712,
+  "calibration_FP": 2967,
+  "calibration_FN": 972
+}

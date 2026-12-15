@@ -1,0 +1,4 @@
+Published model: AAE and ASE recomputed from its per-image files against its Table 6 (ASE = 100 (gt - pred) / gt, positive = under-estimation)
+train n  737 AAE recomputed 7.31 (Table 6: 7.35); ASE C/M/P recomputed +3.28 / +1.85 / -4.34 (Table 6: [3.29, 1.84, -4.37])
+test  n  156 AAE recomputed 7.69 (Table 6: 7.71); ASE C/M/P recomputed +1.97 / +2.15 / -4.13 (Table 6: [1.99, 2.15, -4.14])
+eval  n   30 AAE recomputed 5.65 (Table 6: 5.64); ASE C/M/P recomputed -2.33 / -1.19 / -0.68 (Table 6: [7.66, 3.15, 5.47])

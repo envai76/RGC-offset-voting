@@ -1,0 +1,12 @@
+{
+  "variant": "couple_scale",
+  "epochs": 15,
+  "loss": {
+    "vote": 1.0,
+    "vote_centroid_consistency": 0.5,
+    "vote_adaptive_sigma": true
+  },
+  "steps_per_epoch": 4096,
+  "source": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\offset_scale_v2",
+  "note": "as couple_vote_cent, and the spread of every vote comes from the scale head (all four heads in one term)"
+}

@@ -1,0 +1,23 @@
+{
+ "weights": "<PROJECT_ROOT>\\3_baselines\\artifacts\\cellpose_sam_finetuned_dots\\training\\models\\cpsam_dots_r12_epoch_0030",
+ "disk_radius": 12,
+ "n_epochs": 40,
+ "settings": {
+  "cellpose_sam_ft_F2": [
+   0.0,
+   -1.0
+  ],
+  "cellpose_sam_ft_F1": [
+   0.0,
+   -1.0
+  ]
+ },
+ "tuning_animals": [
+  "15",
+  "20",
+  "23",
+  "47"
+ ],
+ "tuning_F2": 97.63066607988816,
+ "tuning_F1": 96.60284323770492
+}

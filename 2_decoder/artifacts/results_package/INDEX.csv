@@ -1,0 +1,22 @@
+item,title,file
+Table 1,The three decoders,tables/Table_01_decoders.png
+Table 2,The RGC-Structured-2 images,tables/Table_02_dataset.png
+Figure 1,How to read the review images,figures/Figure_01_legend.png
+Figure 2,"Same region of the same image: annotations, OLD, TIER1, REFINED TIER1",figures/Figure_02_examples.png
+Table 3,"Headline results, pooled over all images",tables/Table_03_headline.png
+Table 4,"Results by region, pooled over the images of each region",tables/Table_04_by_region.png
+Figure 3,"Overview: misses, extra detections and total count",figures/Figure_03_overview.png
+Figure 4,Total count versus the annotation total: Bland-Altman by region (border predictions removed),figures/Figure_04_ba_border.png
+Figure 5,Total count versus the annotation total: Bland-Altman by region (all predictions),figures/Figure_05_ba_all.png
+Table 5,Count agreement statistics,tables/Table_05_count_agreement.png
+Figure 6,Missed cells per image,figures/Figure_06_fn_dist.png
+Figure 7,Extra interior detections per image,figures/Figure_07_fp_dist.png
+Figure 8,Unmatched predictions near the image edge (not counted as errors),figures/Figure_08_border_dist.png
+Figure 9,"The trade-off, image by image",figures/Figure_09_tradeoff.png
+Table 6,"Average per image, by region",tables/Table_06_average_per_image.png
+Figure 10,Average change per image compared with OLD,figures/Figure_10_average_change.png
+Figure 11,Consistency across the 11 animals,figures/Figure_11_per_animal.png
+Table 7,Per-animal results,tables/Table_07_per_animal.png
+Table 8,Scoreboard: every change in real units with 95% confidence intervals,tables/Table_08_scoreboard.png
+Figure 12,Where the detections of TIER1 come from,figures/Figure_12_provenance.png
+Table 9,Where the detections of TIER1 come from: numbers,tables/Table_09_provenance.png

@@ -1,0 +1,19 @@
+count_definition,region,decoder,annotation_total,prediction_total,difference_percent
+all predictions,C,old,36039,37206,3.24
+all predictions,M,old,29530,30415,3.0
+all predictions,P,old,18668,19061,2.11
+all predictions,C,tier1,36039,39945,10.84
+all predictions,M,tier1,29530,32135,8.82
+all predictions,P,tier1,18668,19890,6.55
+all predictions,C,tier1_refined,36039,40056,11.15
+all predictions,M,tier1_refined,29530,32181,8.98
+all predictions,P,tier1_refined,18668,19910,6.65
+border predictions removed,C,old,36039,36140,0.28
+border predictions removed,M,old,29530,29475,-0.19
+border predictions removed,P,old,18668,18437,-1.24
+border predictions removed,C,tier1,36039,37784,4.84
+border predictions removed,M,tier1,29530,30455,3.13
+border predictions removed,P,tier1,18668,18927,1.39
+border predictions removed,C,tier1_refined,36039,37852,5.03
+border predictions removed,M,tier1_refined,29530,30485,3.23
+border predictions removed,P,tier1_refined,18668,18941,1.46

@@ -1,0 +1,10 @@
+A_reference,B_tested,region,unit,n,mean_diff_B_minus_A,sd,loa_low,loa_high,images_B_better,images_B_worse,images_same
+old,tier1,C,cells,88,-10.739,7.436,-25.314,3.837,87,0,1
+old,tier1,M,cells,88,-7.193,5.603,-18.176,3.79,88,0,0
+old,tier1,P,cells,88,-3.455,3.48,-10.276,3.367,75,0,13
+old,tier1_refined,C,cells,88,-11.0,7.602,-25.9,3.9,87,0,1
+old,tier1_refined,M,cells,88,-7.261,5.654,-18.343,3.82,88,0,0
+old,tier1_refined,P,cells,88,-3.489,3.517,-10.382,3.404,75,0,13
+tier1,tier1_refined,C,cells,88,-0.261,0.536,-1.312,0.789,19,0,69
+tier1,tier1_refined,M,cells,88,-0.068,0.295,-0.647,0.511,7,1,80
+tier1,tier1_refined,P,cells,88,-0.034,0.183,-0.392,0.324,3,0,85

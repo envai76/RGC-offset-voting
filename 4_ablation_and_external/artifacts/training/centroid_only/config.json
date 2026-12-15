@@ -1,0 +1,15 @@
+{
+  "variant": "centroid_only",
+  "epochs": 15,
+  "loss": {
+    "fg": 0.0,
+    "offset": 0.0,
+    "direction": 0.0,
+    "background": 0.0,
+    "scale": 0.0,
+    "centroid": 1.0
+  },
+  "steps_per_epoch": 4096,
+  "source": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\offset_scale_v2",
+  "note": "only the centre heat map is trained; decoded by peaks of the heat map (centre_heatmap_baseline.py)"
+}

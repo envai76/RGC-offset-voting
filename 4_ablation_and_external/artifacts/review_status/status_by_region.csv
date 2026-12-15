@@ -1,0 +1,16 @@
+method,region,additional,accepted,rejected,pending
+OLD,C,1628,1419,180,29
+OLD,M,893,734,131,28
+OLD,P,304,212,79,13
+TIER1,C,2327,1949,378,0
+TIER1,M,1240,984,256,0
+TIER1,P,490,300,190,0
+Centre heat map,C,2896,1834,338,724
+Centre heat map,M,1764,933,232,599
+Centre heat map,P,846,281,143,422
+Cellpose-SAM zero-shot (F2),C,3036,1471,130,1435
+Cellpose-SAM zero-shot (F2),M,1530,712,71,747
+Cellpose-SAM zero-shot (F2),P,610,163,22,425
+Cellpose-SAM fine-tuned,C,3311,1713,236,1362
+Cellpose-SAM fine-tuned,M,1898,856,150,892
+Cellpose-SAM fine-tuned,P,926,251,91,584

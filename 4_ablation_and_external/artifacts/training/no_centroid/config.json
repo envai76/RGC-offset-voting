@@ -1,0 +1,10 @@
+{
+  "variant": "no_centroid",
+  "epochs": 15,
+  "loss": {
+    "centroid": 0.0
+  },
+  "steps_per_epoch": 4096,
+  "source": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\offset_scale_v2",
+  "note": "centroid head not trained in stage 2 (the decoder never reads it)"
+}

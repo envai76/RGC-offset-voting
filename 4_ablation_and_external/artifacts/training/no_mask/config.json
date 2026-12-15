@@ -1,0 +1,10 @@
+{
+  "variant": "no_mask",
+  "epochs": 15,
+  "loss": {
+    "fg": 0.0
+  },
+  "steps_per_epoch": 4096,
+  "source": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\offset_scale_v2",
+  "note": "mask head not trained; decoder does not use the mask"
+}

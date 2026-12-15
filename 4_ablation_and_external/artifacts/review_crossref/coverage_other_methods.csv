@@ -1,0 +1,6 @@
+method,interior_additional_in_finished_frames,already_accepted,already_rejected,not_yet_seen
+OLD,570,509,48,13
+REFINED TIER1,929,768,131,30
+Cellpose-SAM zero-shot F2-tuned,1692,539,28,1125
+Cellpose-SAM zero-shot F1-tuned,1175,497,27,651
+Cellpose-SAM fine-tuned,1805,664,84,1057

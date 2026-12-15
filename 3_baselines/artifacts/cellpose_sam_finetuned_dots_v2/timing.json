@@ -1,0 +1,18 @@
+{
+ "cellpose_sam_ft_F2": {
+  "frames": 30,
+  "mean_s": 1.4317238633404485,
+  "median_s": 1.4278971999883652,
+  "min_s": 1.4113123000133783,
+  "max_s": 1.455292000027839,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER"
+ },
+ "cellpose_sam_ft_F1": {
+  "frames": 30,
+  "mean_s": 1.4389096133391528,
+  "median_s": 1.4432527000026312,
+  "min_s": 1.4157012000214309,
+  "max_s": 1.4600275999982841,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER"
+ }
+}

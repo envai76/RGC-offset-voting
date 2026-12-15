@@ -1,0 +1,22 @@
+Method,Region,FN,FP interior,Recall %,Precision %,F2 %,Count bias %
+OLD (ours),Central,1527,1628,95.76,95.5,95.71,0.28
+OLD (ours),Middle,948,893,96.79,96.97,96.83,-0.19
+OLD (ours),Peripheral,535,304,97.13,98.35,97.38,-1.24
+TIER1 (ours),Central,582,2327,98.39,93.84,97.44,4.84
+TIER1 (ours),Middle,315,1240,98.93,95.93,98.32,3.13
+TIER1 (ours),Peripheral,231,490,98.76,97.41,98.49,1.39
+REFINED TIER1 (ours),Central,559,2372,98.45,93.73,97.47,5.03
+REFINED TIER1 (ours),Middle,309,1264,98.95,95.85,98.32,3.23
+REFINED TIER1 (ours),Peripheral,228,501,98.78,97.35,98.49,1.46
+"Cellpose-SAM zero-shot, F2-tuned",Central,666,3036,98.15,92.1,96.88,6.58
+"Cellpose-SAM zero-shot, F2-tuned",Middle,492,1530,98.33,94.99,97.65,3.52
+"Cellpose-SAM zero-shot, F2-tuned",Peripheral,388,610,97.92,96.77,97.69,1.19
+"Cellpose-SAM zero-shot, F1-tuned",Central,845,2692,97.66,92.89,96.66,5.13
+"Cellpose-SAM zero-shot, F1-tuned",Middle,584,1322,98.02,95.63,97.53,2.5
+"Cellpose-SAM zero-shot, F1-tuned",Peripheral,466,442,97.5,97.63,97.53,-0.13
+"Cellpose-SAM fine-tuned on dots, F2-tuned",Central,344,3067,99.05,92.09,97.57,7.56
+"Cellpose-SAM fine-tuned on dots, F2-tuned",Middle,287,1625,99.03,94.74,98.14,4.53
+"Cellpose-SAM fine-tuned on dots, F2-tuned",Peripheral,267,587,98.57,96.91,98.23,1.71
+"Cellpose-SAM fine-tuned on dots, F1-tuned",Central,344,3067,99.05,92.09,97.57,7.56
+"Cellpose-SAM fine-tuned on dots, F1-tuned",Middle,287,1625,99.03,94.74,98.14,4.53
+"Cellpose-SAM fine-tuned on dots, F1-tuned",Peripheral,267,587,98.57,96.91,98.23,1.71

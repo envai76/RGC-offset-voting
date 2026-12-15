@@ -1,0 +1,9 @@
+GT_source,region,n,MAE_cells,bias_cells,MAPE_percent,signed_percent
+csv_gt,Overall,264,19.9697,14.0758,6.9224,5.274
+csv_gt,C,88,27.2159,17.1023,7.1759,4.9376
+csv_gt,M,88,19.6023,13.5795,6.4961,4.4701
+csv_gt,P,88,13.0909,11.5455,7.0951,6.4144
+annotation_dot_gt,Overall,264,14.4583,9.2614,4.4959,3.1514
+annotation_dot_gt,C,88,23.4432,13.2614,5.8467,3.6058
+annotation_dot_gt,M,88,13.4432,10.0568,4.1436,3.1411
+annotation_dot_gt,P,88,6.4886,4.4659,3.4973,2.7072

@@ -1,0 +1,37 @@
+Jaccard = TP / (TP + FP + FN) with the matching of the paper; F1 and Jaccard are monotone transforms of each other (J = F1 / (2 - F1)).
+
+==== RGC-Structured-2 (test) (11 animals) ====
+                 method  missed  additional  recall  precision    F1    F2  Jaccard  Jaccard_lo  Jaccard_hi  F1_minus_J  F2_minus_J
+              Ours, OLD    3010        2825   96.43      96.64 96.53 96.47    93.30       92.51       94.04        3.23        3.17
+            Ours, TIER1    1128        4057   98.66      95.35 96.97 97.98    94.13       93.23       94.93        2.85        3.85
+ Cellpose-SAM zero-shot    1546        5176   98.16      94.11 96.09 97.33    92.48       91.45       93.51        3.61        4.84
+Cellpose-SAM fine-tuned     669        6135   99.21      93.16 96.09 97.93    92.47       91.70       93.18        3.62        5.46
+rank of the methods (1 = best): Jaccard: Ours, TIER1 > Ours, OLD > Cellpose-SAM zero-shot > Cellpose-SAM fine-tuned; F1: Ours, TIER1 > Ours, OLD > Cellpose-SAM zero-shot > Cellpose-SAM fine-tuned; F2: Ours, TIER1 > Cellpose-SAM fine-tuned > Cellpose-SAM zero-shot > Ours, OLD
+identity check, max |J - F1/(2-F1)| in percentage points: 0.000000
+  TIER1 minus Ours, OLD                Jaccard   +0.83 pp  [+0.30, +1.43]
+  TIER1 minus Ours, OLD                F1        +0.44 pp  [+0.16, +0.76]
+  TIER1 minus Ours, OLD                F2        +1.51 pp  [+1.18, +1.88]
+  TIER1 minus Cellpose-SAM zero-shot   Jaccard   +1.65 pp  [+1.13, +2.29]
+  TIER1 minus Cellpose-SAM zero-shot   F1        +0.88 pp  [+0.60, +1.23]
+  TIER1 minus Cellpose-SAM zero-shot   F2        +0.65 pp  [+0.46, +0.83]
+  TIER1 minus Cellpose-SAM fine-tuned  Jaccard   +1.66 pp  [+1.40, +1.90]
+  TIER1 minus Cellpose-SAM fine-tuned  F1        +0.89 pp  [+0.75, +1.01]
+  TIER1 minus Cellpose-SAM fine-tuned  F2        +0.04 pp  [-0.22, +0.26]
+
+==== External XGB_UNetFuse (893 frames with dots) (41 animals) ====
+                 method  missed  additional  recall  precision    F1    F2  Jaccard  Jaccard_lo  Jaccard_hi  F1_minus_J  F2_minus_J
+              Ours, OLD   42654       16714   85.96      93.99 89.80 87.46    81.48       79.93       82.83        8.31        5.98
+            Ours, TIER1   25269       24310   91.68      91.97 91.83 91.74    84.89       83.78       85.92        6.94        6.85
+ Cellpose-SAM zero-shot   44866       27696   85.23      90.34 87.71 86.21    78.11       75.52       80.31        9.60        8.09
+Cellpose-SAM fine-tuned   31204       29089   89.73      90.36 90.04 89.86    81.89       80.66       82.96        8.15        7.96
+rank of the methods (1 = best): Jaccard: Ours, TIER1 > Cellpose-SAM fine-tuned > Ours, OLD > Cellpose-SAM zero-shot; F1: Ours, TIER1 > Cellpose-SAM fine-tuned > Ours, OLD > Cellpose-SAM zero-shot; F2: Ours, TIER1 > Cellpose-SAM fine-tuned > Ours, OLD > Cellpose-SAM zero-shot
+identity check, max |J - F1/(2-F1)| in percentage points: 0.000000
+  TIER1 minus Ours, OLD                Jaccard   +3.41 pp  [+2.91, +3.98]
+  TIER1 minus Ours, OLD                F1        +2.03 pp  [+1.72, +2.40]
+  TIER1 minus Ours, OLD                F2        +4.29 pp  [+3.78, +4.88]
+  TIER1 minus Cellpose-SAM zero-shot   Jaccard   +6.78 pp  [+5.46, +8.35]
+  TIER1 minus Cellpose-SAM zero-shot   F1        +4.12 pp  [+3.26, +5.17]
+  TIER1 minus Cellpose-SAM zero-shot   F2        +5.53 pp  [+4.28, +7.05]
+  TIER1 minus Cellpose-SAM fine-tuned  Jaccard   +3.00 pp  [+2.58, +3.39]
+  TIER1 minus Cellpose-SAM fine-tuned  F1        +1.78 pp  [+1.53, +2.02]
+  TIER1 minus Cellpose-SAM fine-tuned  F2        +1.89 pp  [+1.54, +2.23]

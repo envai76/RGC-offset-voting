@@ -1,0 +1,11 @@
+{
+  "checkpoint_path": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\08_geometry_consistent_finetune\\latest.pth",
+  "checkpoint_epoch": 4,
+  "weights": "ema_state_dict",
+  "decoder_path": "<PROJECT_ROOT>\\1_training\\artifacts\\method08_evaluation\\finetune_epoch_001\\frozen_decoder.json",
+  "decoder_calibration_epoch": 1,
+  "mask_threshold": 0.5,
+  "std_factor": 6.0,
+  "peak_distance": 7,
+  "merge_factor": 0.35
+}

@@ -1,0 +1,38 @@
+{
+  "fixed": {
+    "mask_threshold": 0.35,
+    "std_factor": 1.5,
+    "peak_distance": 5,
+    "param": 6.0,
+    "tuning_F2": 98.03756531197597,
+    "tuning_F1": 97.06565810349524,
+    "tuning_recall": 98.69638899752314,
+    "tuning_precision": 95.48793946082296,
+    "tuning_missed": 400,
+    "tuning_extra_interior": 1431
+  },
+  "frame": {
+    "mask_threshold": 0.35,
+    "std_factor": 1.5,
+    "peak_distance": 5,
+    "param": 0.1,
+    "tuning_F2": 98.03756531197597,
+    "tuning_F1": 97.06565810349524,
+    "tuning_recall": 98.69638899752314,
+    "tuning_precision": 95.48793946082296,
+    "tuning_missed": 400,
+    "tuning_extra_interior": 1431
+  },
+  "peak": {
+    "mask_threshold": 0.35,
+    "std_factor": 1.5,
+    "peak_distance": 5,
+    "param": 0.1,
+    "tuning_F2": 98.03756531197597,
+    "tuning_F1": 97.06565810349524,
+    "tuning_recall": 98.69638899752314,
+    "tuning_precision": 95.48793946082296,
+    "tuning_missed": 400,
+    "tuning_extra_interior": 1431
+  }
+}

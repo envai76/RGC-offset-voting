@@ -1,0 +1,140 @@
+External test, XGB_UNetFuse data, frozen settings, no re-tuning (cells; animal-level 95% intervals in brackets)
+old / tier1 = our network with the two decoders; cp_zeroshot / cp_finetuned = Cellpose-SAM (F2-tuned settings)
+
+==== decoder OLD ====
+CELL LEVEL, 893 frames with dots, 303851 annotated cells, 41 animals
+  matched 261197, missed 42654, additional interior detections 16714, border detections ignored 3880
+  recall     85.96  [84.22, 87.44]
+  precision  93.99  [93.44, 94.56]
+  F1         89.80  [88.85, 90.61]
+  F2         87.46  [86.02, 88.68]
+COUNT LEVEL against the manual count: 923 frames, 314478 cells (all detections of a frame counted)
+  net_error_cells   -23002.00
+  pooled_bias_pct       -7.31  [-9.37, -5.49]
+  MAE_cells             28.13  [22.48, 34.71]
+  MAPE_pct               7.72  [6.42, 9.21]
+  RMSE_cells            44.74
+  accuracy_pct          92.28
+  pearson_r              0.94  [0.92, 0.97]
+  R2                     0.89
+  ICC21                  0.91
+  BA_bias_pct           -5.90
+  BA_lower_pct         -25.74
+  BA_upper_pct          13.94
+COUNT LEVEL against the annotated dots: 893 frames, 303851 cells (all detections of a frame counted)
+  net_error_cells   -22060.00
+  pooled_bias_pct       -7.26  [-9.29, -5.46]
+  MAE_cells             27.74  [21.99, 34.33]
+  MAPE_pct               7.60  [6.30, 9.10]
+  RMSE_cells            44.47
+  accuracy_pct          92.40
+  pearson_r              0.94  [0.92, 0.97]
+  R2                     0.89
+  ICC21                  0.91
+  BA_bias_pct           -5.81
+  BA_lower_pct         -25.54
+  BA_upper_pct          13.92
+
+==== decoder TIER1 ====
+CELL LEVEL, 893 frames with dots, 303851 annotated cells, 41 animals
+  matched 278582, missed 25269, additional interior detections 24310, border detections ignored 8696
+  recall     91.68  [90.68, 92.58]
+  precision  91.97  [91.25, 92.73]
+  F1         91.83  [91.18, 92.43]
+  F2         91.74  [90.89, 92.47]
+COUNT LEVEL against the manual count: 923 frames, 314478 cells (all detections of a frame counted)
+  net_error_cells     7465.00
+  pooled_bias_pct        2.37  [0.97, 3.74]
+  MAE_cells             19.30  [16.66, 22.47]
+  MAPE_pct               6.22  [5.06, 7.58]
+  RMSE_cells            27.83
+  accuracy_pct          93.78
+  pearson_r              0.97  [0.96, 0.98]
+  R2                     0.94
+  ICC21                  0.97
+  BA_bias_pct            3.55
+  BA_lower_pct         -18.13
+  BA_upper_pct          25.23
+COUNT LEVEL against the annotated dots: 893 frames, 303851 cells (all detections of a frame counted)
+  net_error_cells     7737.00
+  pooled_bias_pct        2.55  [1.17, 3.84]
+  MAE_cells             19.37  [16.80, 22.58]
+  MAPE_pct               6.27  [5.15, 7.54]
+  RMSE_cells            27.61
+  accuracy_pct          93.73
+  pearson_r              0.97  [0.96, 0.98]
+  R2                     0.94
+  ICC21                  0.97
+  BA_bias_pct            3.76
+  BA_lower_pct         -17.86
+  BA_upper_pct          25.38
+
+==== decoder CP_ZEROSHOT ====
+CELL LEVEL, 893 frames with dots, 303851 annotated cells, 41 animals
+  matched 258985, missed 44866, additional interior detections 27696, border detections ignored 7445
+  recall     85.23  [82.57, 87.50]
+  precision  90.34  [89.32, 91.29]
+  F1         87.71  [86.06, 89.08]
+  F2         86.21  [83.95, 88.10]
+COUNT LEVEL against the manual count: 923 frames, 314478 cells (all detections of a frame counted)
+  net_error_cells   -10241.00
+  pooled_bias_pct       -3.26  [-6.15, -0.69]
+  MAE_cells             36.61  [30.08, 44.37]
+  MAPE_pct              10.48  [8.83, 12.44]
+  RMSE_cells            61.35
+  accuracy_pct          89.52
+  pearson_r              0.86  [0.80, 0.91]
+  R2                     0.74
+  ICC21                  0.85
+  BA_bias_pct           -2.27
+  BA_lower_pct         -34.05
+  BA_upper_pct          29.51
+COUNT LEVEL against the annotated dots: 893 frames, 303851 cells (all detections of a frame counted)
+  net_error_cells    -9725.00
+  pooled_bias_pct       -3.20  [-6.07, -0.59]
+  MAE_cells             36.92  [30.28, 44.74]
+  MAPE_pct              10.56  [8.91, 12.52]
+  RMSE_cells            61.70
+  accuracy_pct          89.44
+  pearson_r              0.86  [0.80, 0.91]
+  R2                     0.73
+  ICC21                  0.85
+  BA_bias_pct           -2.20
+  BA_lower_pct         -34.18
+  BA_upper_pct          29.78
+
+==== decoder CP_FINETUNED ====
+CELL LEVEL, 893 frames with dots, 303851 annotated cells, 41 animals
+  matched 272647, missed 31204, additional interior detections 29089, border detections ignored 2845
+  recall     89.73  [88.55, 90.73]
+  precision  90.36  [89.65, 91.12]
+  F1         90.04  [89.30, 90.69]
+  F2         89.86  [88.87, 90.68]
+COUNT LEVEL against the manual count: 923 frames, 314478 cells (all detections of a frame counted)
+  net_error_cells      261.00
+  pooled_bias_pct        0.08  [-1.40, 1.49]
+  MAE_cells             19.07  [16.79, 21.67]
+  MAPE_pct               5.40  [4.76, 6.14]
+  RMSE_cells            29.70
+  accuracy_pct          94.60
+  pearson_r              0.96  [0.95, 0.97]
+  R2                     0.93
+  ICC21                  0.96
+  BA_bias_pct            0.42
+  BA_lower_pct         -15.47
+  BA_upper_pct          16.31
+COUNT LEVEL against the annotated dots: 893 frames, 303851 cells (all detections of a frame counted)
+  net_error_cells      730.00
+  pooled_bias_pct        0.24  [-1.22, 1.62]
+  MAE_cells             18.96  [16.68, 21.54]
+  MAPE_pct               5.36  [4.76, 6.04]
+  RMSE_cells            29.37
+  accuracy_pct          94.64
+  pearson_r              0.96  [0.95, 0.97]
+  R2                     0.93
+  ICC21                  0.96
+  BA_bias_pct            0.59
+  BA_lower_pct         -14.92
+  BA_upper_pct          16.11
+
+Annotated dots against the manual count (893 frames): net -848 cells, 500 frames differ, largest difference 77 cells

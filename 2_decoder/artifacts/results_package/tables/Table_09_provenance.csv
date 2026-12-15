@@ -1,0 +1,10 @@
+Group,Detections / points,Correct (TP),Interior extra,Border extra,Note
+All TIER1 detections,"91,970","83,109","4,057","4,804",
+OLD also has a detection within 12 px,"85,988","80,320","2,978","2,690",
+New location (no OLD detection within 12 px),"5,982","2,789","1,079","2,114",
+TIER1 interior extras that REFINED also has (within 5 px),"4,047",-,-,-,"99.8% of 4,057"
+REFINED interior extras that TIER1 does not have,90,-,-,-,"2.2% of 4,137"
+Brightness at: Empty background,"21,222",-,-,-,median 0.075  (10th - 90th percentile: 0.015 - 0.182)
+Brightness at: Correct detections (TIER1),"83,109",-,-,-,median 0.649  (10th - 90th percentile: 0.469 - 0.875)
+Brightness at: Interior extras: OLD has one too,"2,978",-,-,-,median 0.575  (10th - 90th percentile: 0.382 - 0.818)
+Brightness at: Interior extras: new in TIER1,"1,079",-,-,-,median 0.584  (10th - 90th percentile: 0.356 - 0.848)

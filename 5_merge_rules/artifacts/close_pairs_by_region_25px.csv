@@ -1,0 +1,10 @@
+rule,region,pairs_25px,both_found_25px,one_found_25px,missed,extra_interior
+fixed,C,193,151,42,443,2669
+fixed,M,88,79,9,233,1499
+fixed,P,37,29,8,162,648
+frame,C,193,151,42,443,2669
+frame,M,88,79,9,233,1499
+frame,P,37,29,8,162,648
+peak,C,193,151,42,443,2669
+peak,M,88,79,9,233,1499
+peak,P,37,29,8,162,647

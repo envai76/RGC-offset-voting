@@ -1,0 +1,26 @@
+review file saved at 2026-12-07T14:52:27+00:00, reviewer expert_1, dataset structured2-tier1-fp-review-v1
+frames finished: 96 of 264 (36.4%)
+interior candidates decided: 900 of 4057 (accepted 769, rejected 131, undecided 0)
+border candidates decided: 1477 (accepted 1438, rejected 39)
+
+accepted share of the interior candidates, per animal:
+decision    a   r  accept_%
+animal                     
+27        194  21      90.2
+28        247  25      90.8
+30        183  38      82.8
+32        145  47      75.5
+
+detections that differ with (full) and without (no_scale) the scale head, against the decisions already made (match within 10 px of a TIER1 candidate):
+  only in full: 246 in all frames; 75 lie in the finished frames; of those 35 accepted, 12 rejected, 28 have no decision yet (no TIER1 candidate at that spot)
+  only in no_scale: 41 in all frames; 5 lie in the finished frames; of those 2 accepted, 1 rejected, 2 have no decision yet (no TIER1 candidate at that spot)
+
+interior additional detections of the other methods in the finished frames, and how many already have a decision:
+                         method  interior_additional_in_finished_frames  already_accepted  already_rejected  not_yet_seen
+                            OLD                                     570               509                48            13
+                  REFINED TIER1                                     929               768               131            30
+Cellpose-SAM zero-shot F2-tuned                                    1692               539                28          1125
+Cellpose-SAM zero-shot F1-tuned                                    1175               497                27           651
+        Cellpose-SAM fine-tuned                                    1805               664                84          1057
+
+blind list for the finished frames: 1859 spots not yet seen (review_union_blind.csv; the key stays with us)

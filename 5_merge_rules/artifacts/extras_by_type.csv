@@ -1,0 +1,4 @@
+rule,missed,extra_interior,extra_next_to_a_cell,extra_isolated,extra_near_a_close_pair
+fixed,838,4816,1748,3068,5
+frame,838,4816,1748,3068,5
+peak,838,4815,1747,3068,5

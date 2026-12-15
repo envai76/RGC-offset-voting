@@ -1,0 +1,12 @@
+{
+  "variant": "offset_only",
+  "epochs": 15,
+  "loss": {
+    "fg": 0.0,
+    "centroid": 0.0,
+    "scale": 0.0
+  },
+  "steps_per_epoch": 4096,
+  "source": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\offset_scale_v2",
+  "note": "only the offset (and its direction/background terms)"
+}

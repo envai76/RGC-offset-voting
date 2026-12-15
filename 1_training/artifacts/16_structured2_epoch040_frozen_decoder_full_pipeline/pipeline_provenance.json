@@ -1,0 +1,32 @@
+{
+  "input": "RGC-Structured-2 raw full-resolution images",
+  "normalization": "whole-image percentile 1-99",
+  "input_window": 512,
+  "valid_core": 384,
+  "halo": 64,
+  "checkpoint": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\08_geometry_consistent_finetune\\latest.pth",
+  "epoch": 40,
+  "weights": "ema_state_dict",
+  "decoder_path": "<PROJECT_ROOT>\\1_training\\artifacts\\method08_selected_pair\\finetune_epoch_040\\frozen_decoder.json",
+  "decoder": {
+    "checkpoint_path": "<PROJECT_ROOT>\\1_training\\artifacts\\training\\08_geometry_consistent_finetune\\latest.pth",
+    "checkpoint_epoch": 40,
+    "weights": "ema_state_dict",
+    "mask_threshold": 0.6,
+    "std_factor": 4.0,
+    "peak_distance": 7,
+    "merge_factor": 0.35,
+    "selection_score": 8.44181886464263,
+    "calibration_MAE_cells": 7.770833333333333,
+    "calibration_MAPE_percent": 2.640701957290208,
+    "calibration_p95_APE_percent": 7.273877292852625,
+    "score_definition": "MAE + 0.25*abs(bias) + 0.10*worst_region_abs_bias + 0.05*p95_APE",
+    "calibration_dataset": "RGC-Structured only",
+    "calibration_animals": [
+      "15",
+      "20",
+      "23",
+      "47"
+    ]
+  }
+}
