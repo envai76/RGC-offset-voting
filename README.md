@@ -2,7 +2,18 @@
 
 Code, result tables and annotations for the paper *Dot-Supervised Counting and Localization of Retinal Ganglion Cells by Offset Voting, with an Expert Audit of the Reference* (IEEE TMI submission; citation and DOI: see `CITATION.cff`).
 
-A network is trained from one dot per cell. It predicts a foreground mask, an offset to the cell centre, a centre map and the local cell spacing; every foreground pixel votes at its predicted centre, and the decoder turns the vote map into cell positions (TIER1 = the recall-oriented decoder of the paper). Detections are scored cell by cell with one ruler for every method.
+A network is trained from one dot per cell. It predicts a foreground mask, an offset to the cell centre, a centre map and the local cell spacing; every foreground pixel votes at its predicted centre, and the decoder turns the vote map into cell positions (the recall-oriented decoder of the paper; see *Names used in the code and in the paper*). Detections are scored cell by cell with one ruler for every method.
+
+## Names used in the code and in the paper
+
+The result files and code use the working names of the development phase. The manuscript uses descriptive names:
+
+| In the code and result files | In the paper | Meaning |
+|---|---|---|
+| `OLD` | global decoder (GD) | one pass, frame-wide threshold, one radius per frame; tuned for agreement with totals |
+| `TIER1` | adaptive decoder (AD) | flip averaging, local vote threshold, spacing-dependent merge radius; tuned for recall (F2) |
+
+Both decoders read the same trained network. `TIER1` is the main decoder of the paper.
 
 ## What is where
 
@@ -24,7 +35,7 @@ All images are 1400 x 1400 pixel fluorescence images of RBPMS-labelled whole-mou
 
 Files in this repository: `RGC_Structured*/dots/` (one PNG per frame, one white dot per cell), `RGC_Structured*/*.csv` (manual counts), and for RGC-Structured-2 `RGC_Structured_2/expert_review/`:
 
-- `review_labels.csv`: the expert's decision on 8,861 detections (interior 4,057 and border 4,804; `accepted` or `rejected`) of the TIER1 decoder that had no matching dot.
+- `review_labels.csv`: the expert's decision on 8,861 detections (interior 4,057 and border 4,804; `accepted` or `rejected`) of the TIER1 (adaptive) decoder that had no matching dot.
 - `review_decisions.json`, `review_data.js`: the same decisions in the format of the review tool, and the candidate positions shown to the reviewer.
 
 The reference dots were **not** changed by the review; the labels are reported next to them.
@@ -43,7 +54,7 @@ All scripts find the repository root by looking for the folder `RGC_Structured_2
 | Folder | Content |
 |---|---|
 | `1_training` | animal split, window dataset, stage-1 training (52 epochs), calibration, and the 40-epoch fine-tune that gives the main network (notebook 08) |
-| `2_decoder` | the TIER1 decoder: calibration, frozen settings, evaluation, Bland-Altman, regional results |
+| `2_decoder` | the TIER1 (adaptive, AD) decoder: calibration, frozen settings, evaluation, Bland-Altman, regional results |
 | `3_baselines` | scoring ruler (`baseline_common.py`) and the Cellpose-SAM baselines (zero-shot and fine-tuned on dots) |
 | `4_ablation_and_external` | head ablation, seeds, centre-heat-map baseline, external data evaluation, expert-review tables (`review_status_table.py`, `review_crossref.py`); see its README |
 | `5_merge_rules` | merge-rule and count-agreement analysis |
